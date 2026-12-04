@@ -5,93 +5,138 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>跨境卖家小报</title>
 <meta name="description" content="跨境卖家小报：全球卖家一报看全。每周汇总各大跨境电商平台政策、关税、物流与合规动态。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#FAF9F6; --surface:#FFFFFF; --ink:#1C1C1F; --body:#3D3D42; --muted:#75726B;
-  --border:#E9E5DC; --chip:#F1EEE7; --chip-ink:#55534D; --accent:#1C1C1F;
-  --shadow:0 1px 2px rgba(28,28,31,.04),0 8px 24px -18px rgba(28,28,31,.25);
+  --bg:#FAF8F5; --surface:#FFFFFF; --ink:#1C1C1F; --body:#3D3D42; --muted:#7A766E;
+  --border:#E9E4DA; --chip:#F1EDE6; --chip-ink:#55534D; --accent:#d93a1e;
+  --shadow:0 1px 2px rgba(28,28,31,.04),0 10px 28px -20px rgba(28,28,31,.28);
+  --hdr:57px;
 }
 html[data-theme="dark"]{
   --bg:#26282E; --surface:#2F3138; --ink:#F4F4F1; --body:#C9CAD0; --muted:#9BA0A8;
-  --border:#3B3D45; --chip:#34363E; --chip-ink:#C9CAD0; --accent:#F4F4F1;
-  --shadow:0 1px 2px rgba(0,0,0,.25),0 8px 24px -18px rgba(0,0,0,.6);
+  --border:#3B3D45; --chip:#34363E; --chip-ink:#C9CAD0; --accent:#ff6a3d;
+  --shadow:0 1px 2px rgba(0,0,0,.25),0 10px 28px -20px rgba(0,0,0,.6);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  font-family:"Noto Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
   -webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
-a{color:inherit}
-.marquee{border-bottom:1px solid var(--border);overflow:hidden;white-space:nowrap;
-  font-size:12px;letter-spacing:.14em;color:var(--muted);padding:7px 0;text-transform:uppercase}
-.marquee-track{display:inline-block;padding-left:100%;animation:scroll 40s linear infinite}
-@keyframes scroll{to{transform:translateX(-100%)}}
+.font-display{font-family:"Noto Serif SC","Songti SC",serif}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+#progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:60}
+header.site{position:sticky;top:0;z-index:50;height:var(--hdr);
+  background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--border)}
+header.site .in{max-width:1080px;margin:0 auto;padding:0 20px;height:100%;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;letter-spacing:.04em}
+.brand .dot{width:11px;height:11px;background:var(--accent);flex:none}
+header.site .sp{flex:1}
+.langs{display:flex;gap:4px}
+.langs button,.theme-btn{border:1px solid var(--border);background:var(--surface);color:var(--muted);
+  border-radius:999px;padding:6px 11px;font-size:12.5px;cursor:pointer}
+.langs button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600}
+.theme-btn{display:inline-flex;align-items:center;justify-content:center;width:33px;height:33px;padding:0;border-radius:50%}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.masthead{padding:44px 0 26px;border-bottom:2px solid var(--ink)}
-.masthead h1{font-size:clamp(38px,7vw,58px);font-weight:800;letter-spacing:.06em;line-height:1.1}
-.masthead .tagline{margin-top:10px;font-size:clamp(15px,2.6vw,19px);color:var(--body);letter-spacing:.02em}
-.masthead .meta{margin-top:14px;font-size:13px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap}
-.toolbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+.hero{position:relative;overflow:hidden;padding:56px 0 44px;border-bottom:1px solid var(--border)}
+.hero::before{content:'';position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(560px 300px at 85% -60px,color-mix(in srgb,var(--accent) 13%,transparent),transparent 70%),
+    linear-gradient(color-mix(in srgb,var(--ink) 4%,transparent) 1px,transparent 1px),
+    linear-gradient(90deg,color-mix(in srgb,var(--ink) 4%,transparent) 1px,transparent 1px);
+  background-size:auto,44px 44px,44px 44px}
+.hero .in{position:relative}
+.eyebrow{display:flex;align-items:center;gap:9px;color:var(--accent);
+  font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.28em}
+.eyebrow .pulse{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pl 1.8s ease-in-out infinite}
+@keyframes pl{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 45%,transparent)}55%{box-shadow:0 0 0 7px transparent}}
+.hero h1{font-family:"Noto Serif SC","Songti SC",serif;font-weight:900;line-height:1.16;
+  font-size:clamp(40px,7.5vw,64px);letter-spacing:.02em;margin-top:18px}
+.hero h1 .l2{color:var(--accent)}
+.hero .intro{margin-top:18px;max-width:640px;font-size:15.5px;line-height:1.85;color:var(--body)}
+.hero .upd{margin-top:14px;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);letter-spacing:.04em}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;max-width:640px}
+.stat{border-top:2px solid var(--ink);padding-top:10px}
+.stat .num{font-family:"Noto Serif SC",serif;font-weight:900;font-size:clamp(28px,4.5vw,38px);line-height:1}
+.stat .lab{margin-top:6px;font-size:12.5px;color:var(--muted);letter-spacing:.08em}
+.ticker{border-bottom:1px solid var(--border);overflow:hidden;white-space:nowrap;
+  font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:var(--muted);
+  padding:8px 0;text-transform:uppercase}
+.ticker-track{display:inline-block;padding-left:100%;animation:scroll 42s linear infinite}
+@keyframes scroll{to{transform:translateX(-100%)}}
+.controls{position:sticky;top:var(--hdr);z-index:40;
+  background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
   border-bottom:1px solid var(--border);padding:12px 0}
-.toolbar-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.search{flex:1 1 220px;display:flex;align-items:center;gap:8px;background:var(--surface);
+.search{display:flex;align-items:center;gap:8px;background:var(--surface);
   border:1px solid var(--border);border-radius:999px;padding:8px 14px}
 .search input{flex:1;border:none;outline:none;background:transparent;color:var(--ink);font-size:14px;min-width:0}
 .search svg{flex:none;opacity:.55}
-.langs{display:flex;gap:4px}
-.langs button,.theme-btn{border:1px solid var(--border);background:var(--surface);color:var(--muted);
-  border-radius:999px;padding:7px 11px;font-size:12.5px;cursor:pointer;letter-spacing:.02em}
-.langs button.on{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:600}
-.theme-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border-radius:50%}
 .chips{display:flex;gap:8px;margin-top:12px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;border:1px solid var(--border);background:var(--surface);color:var(--chip-ink);
   border-radius:999px;padding:6px 13px;font-size:13px;cursor:pointer}
-.chip.on{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:600}
-.stream{display:grid;grid-template-columns:1fr;gap:16px;padding:26px 0 10px}
-@media(min-width:640px){.stream{grid-template-columns:1fr 1fr}}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;
-  padding:18px 20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:9px}
-.card .meta{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted)}
-.card .tag{margin-left:auto;background:var(--chip);color:var(--chip-ink);border-radius:999px;
-  padding:3px 10px;font-size:12px;letter-spacing:.03em;flex:none}
-.card h2{font-size:16.5px;line-height:1.5;font-weight:650;letter-spacing:.01em}
-.card p{font-size:14px;line-height:1.8;color:var(--body)}
-.card.brief{justify-content:center}
-.card.brief p{font-size:14px}
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:56px 0;font-size:14px}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.cols{display:flex;gap:16px;padding:26px 0 10px;align-items:flex-start}
+.col{flex:1;display:flex;flex-direction:column;gap:16px;min-width:0}
+.card{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--border);
+  border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--accent);
+  transform:scaleY(0);transform-origin:top;transition:transform .3s ease}
+.card:hover::before{transform:scaleY(1)}
+.card.brief{border-style:dashed}
+.card .top{display:flex;align-items:flex-start;gap:12px}
+.dateblock{display:flex;align-items:baseline;gap:9px}
+.dateblock .day{font-family:"Noto Serif SC",serif;font-weight:900;font-size:30px;line-height:1}
+.dateblock .ym{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);line-height:1.5;letter-spacing:.03em}
+.card .no{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);letter-spacing:.06em}
+.card .pill{display:inline-block;margin-top:12px;background:var(--accent);color:#fff;border-radius:999px;
+  padding:2.5px 10px;font-size:11.5px;letter-spacing:.05em}
+.card.brief .pill{background:transparent;color:var(--accent);border:1px dashed var(--accent)}
+.card h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;line-height:1.5;font-weight:600;margin-top:10px}
+.card p{font-size:14px;line-height:1.85;color:var(--body);margin-top:8px}
+.card.brief p{margin-top:10px}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+.rv.in{opacity:1;transform:none}
+.empty{text-align:center;color:var(--muted);padding:56px 0;font-size:14px}
 footer{border-top:1px solid var(--border);margin-top:26px;padding:22px 0 40px;
   font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer .b{font-family:"Noto Serif SC",serif;font-weight:900;color:var(--ink);letter-spacing:.05em}
 .sentinel{height:8px}
 </style>
 </head>
 <body>
-<div class="marquee"><span class="marquee-track" id="marquee"></span></div>
-<div class="wrap">
-  <header class="masthead">
-    <h1>跨境卖家小报</h1>
-    <div class="tagline" id="tagline"></div>
-    <div class="meta"><span id="todayLine"></span><span id="countLine"></span></div>
-  </header>
-</div>
-<div class="toolbar">
-  <div class="wrap">
-    <div class="toolbar-row">
-      <label class="search">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
-        <input id="q" type="search" autocomplete="off">
-      </label>
-      <div class="langs" id="langs"></div>
-      <button class="theme-btn" id="themeBtn" aria-label="theme"></button>
-    </div>
-    <div class="chips" id="chips"></div>
+<div id="progress"></div>
+<header class="site"><div class="in">
+  <div class="brand font-display"><span class="dot"></span>跨境卖家小报</div>
+  <div class="sp"></div>
+  <div class="langs" id="langs"></div>
+  <button class="theme-btn" id="themeBtn" aria-label="theme"></button>
+</div></header>
+<section class="hero"><div class="wrap in">
+  <div class="eyebrow"><span class="pulse"></span>NEWS FEED</div>
+  <h1><span id="h1a"></span><br><span class="l2" id="h1b"></span></h1>
+  <p class="intro" id="intro"></p>
+  <div class="upd" id="updNote"></div>
+  <div class="stats">
+    <div class="stat"><div class="num" id="stEntries">0</div><div class="lab" id="stEntriesLab"></div></div>
+    <div class="stat"><div class="num" id="stTags">0</div><div class="lab" id="stTagsLab"></div></div>
+    <div class="stat"><div class="num" id="stLangs">0</div><div class="lab" id="stLangsLab"></div></div>
   </div>
-</div>
+</div></section>
+<div class="ticker"><span class="ticker-track" id="ticker"></span></div>
+<div class="controls"><div class="wrap">
+  <label class="search">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+    <input id="q" type="search" autocomplete="off">
+  </label>
+  <div class="chips" id="chips"></div>
+</div></div>
 <div class="wrap">
-  <main class="stream" id="stream"></main>
+  <main id="stream"></main>
   <div class="sentinel" id="sentinel"></div>
-  <footer><span>跨境卖家小报</span><span id="footNote"></span></footer>
+  <footer><span class="b">跨境卖家小报</span><span id="footNote"></span></footer>
 </div>
 <script>
 const LANGS = ['zh','en','id','vi','th'];
@@ -105,33 +150,38 @@ const TAG_I18N = {
   th: ['โลจิสติกส์','ภาษีศุลกากร','การปฏิบัติตามกฎ','ข่าวแพลตฟอร์ม','นโยบาย','ค่าธรรมเนียม','ข้อจำกัดแบรนด์','แพลตฟอร์มขัดข้อง']
 };
 const UI = {
-  zh:{tagline:'全球卖家一报看全', search:'搜索动态…', all:'全部', brief:'简讯',
-      count:n=>`共 ${n} 条动态`, empty:'没有找到相关动态。',
+  zh:{hero:['全球卖家','一报看全'], intro:'汇总各大跨境电商平台的政策、关税、物流与合规动态，改写成一篇篇能独立看懂的新闻简讯，为全球卖家整理发布。',
+      search:'搜索动态…', all:'全部', brief:'简讯', empty:'没有找到相关动态。',
       foot:'每周日 20:00（美东时间）更新 · 北京时间周一 09:00（夏令时 08:00）',
+      stats:['条动态','个分类','种语言'],
       marquee:['全球卖家一报看全','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','每周日更新']},
-  en:{tagline:'One feed for sellers worldwide', search:'Search updates…', all:'All', brief:'Briefs',
-      count:n=>`${n} updates`, empty:'No matching updates.',
+  en:{hero:['One feed for','sellers worldwide'], intro:'Platform policy, tariff, logistics and compliance updates from the major cross-border marketplaces, rewritten as standalone news briefs for sellers everywhere.',
+      search:'Search updates…', all:'All', brief:'Briefs', empty:'No matching updates.',
       foot:'Updated Sundays 20:00 ET · Mondays 09:00 Beijing time (08:00 during daylight saving)',
+      stats:['updates','categories','languages'],
       marquee:['One feed for sellers worldwide','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','Updated every Sunday']},
-  id:{tagline:'Satu kabar untuk penjual di seluruh dunia', search:'Cari berita…', all:'Semua', brief:'Berita Singkat',
-      count:n=>`${n} kabar`, empty:'Tidak ada kabar yang cocok.',
+  id:{hero:['Satu kabar untuk','penjual di seluruh dunia'], intro:'Kabar kebijakan platform, kepabeanan, logistik, dan kepatuhan dari marketplace lintas batas utama, ditulis ulang sebagai berita singkat yang berdiri sendiri untuk penjual di mana pun.',
+      search:'Cari berita…', all:'Semua', brief:'Berita Singkat', empty:'Tidak ada kabar yang cocok.',
       foot:'Diperbarui Minggu 20:00 ET · Senin 09:00 waktu Beijing (08:00 saat daylight saving)',
+      stats:['kabar','kategori','bahasa'],
       marquee:['Satu kabar untuk penjual di seluruh dunia','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','Diperbarui setiap Minggu']},
-  vi:{tagline:'Một bản tin cho người bán khắp thế giới', search:'Tìm kiếm tin…', all:'Tất cả', brief:'Tin ngắn',
-      count:n=>`${n} tin`, empty:'Không tìm thấy tin phù hợp.',
+  vi:{hero:['Một bản tin cho','người bán khắp thế giới'], intro:'Cập nhật chính sách nền tảng, thuế quan, logistics và tuân thủ từ các sàn thương mại điện tử xuyên biên giới lớn, được viết lại thành các bản tin ngắn độc lập cho người bán ở khắp nơi.',
+      search:'Tìm kiếm tin…', all:'Tất cả', brief:'Tin ngắn', empty:'Không tìm thấy tin phù hợp.',
       foot:'Cập nhật Chủ nhật 20:00 ET · Thứ Hai 09:00 giờ Bắc Kinh (08:00 vào mùa hè)',
+      stats:['tin','mục','ngôn ngữ'],
       marquee:['Một bản tin cho người bán khắp thế giới','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','Cập nhật mỗi Chủ nhật']},
-  th:{tagline:'สำหรับผู้ขายทั่วโลก', search:'ค้นหาข่าว…', all:'ทั้งหมด', brief:'ข่าวสั้น',
-      count:n=>`${n} ข่าว`, empty:'ไม่พบข่าวที่ตรงกัน',
+  th:{hero:['ข่าวเดียวสำหรับ','ผู้ขายทั่วโลก'], intro:'รวมข่าวนโยบายแพลตฟอร์ม ภาษีศุลกากร โลจิสติกส์ และการปฏิบัติตามกฎจากมาร์เก็ตเพลสข้ามพรมแดนหลัก เขียนใหม่เป็นข่าวสั้นที่อ่านเข้าใจได้ในตัวเอง สำหรับผู้ขายทั่วโลก',
+      search:'ค้นหาข่าว…', all:'ทั้งหมด', brief:'ข่าวสั้น', empty:'ไม่พบข่าวที่ตรงกัน',
       foot:'อัปเดตวันอาทิตย์ 20:00 ET · วันจันทร์ 09:00 เวลาปักกิ่ง (08:00 ช่วงออมแสง)',
+      stats:['ข่าว','หมวด','ภาษา'],
       marquee:['สำหรับผู้ขายทั่วโลก','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','อัปเดตทุกวันอาทิตย์']}
 };
 const LANG_NAMES = {zh:'中文', en:'EN', id:'ID', vi:'VI', th:'TH'};
-let lang = localStorage.getItem('kb-lang') || 'zh';
+let lang = localStorage.getItem('asgtg-digest-lang') || 'zh';
 if (!LANGS.includes(lang)) lang = 'zh';
-let theme = localStorage.getItem('kb-theme') || 'light';
-let entries = [], activeTag = 'ALL', query = '', shown = 0;
-const BATCH = 12;
+let theme = localStorage.getItem('asgtg-digest-theme') || 'light';
+let entries = [], activeTag = 'ALL', query = '', shown = 0, statsDone = false;
+const PAGE_SIZE = 14;
 const $ = id => document.getElementById(id);
 const loadedLangs = new Set(['zh']);
 function keyOf(e){
@@ -148,7 +198,6 @@ function loadLang(l){
     if (lang === l) render(true);
   }).catch(() => {});
 }
-
 function applyTheme(){
   document.documentElement.dataset.theme = theme;
   $('themeBtn').innerHTML = theme === 'light'
@@ -165,13 +214,6 @@ function tagLabel(zhTag){
   const i = TAG_ZH.indexOf(zhTag);
   return i >= 0 ? TAG_I18N[lang][i] : zhTag;
 }
-function fmtDate(dstr){
-  const d = new Date(dstr + 'T12:00:00');
-  const loc = LOCALES[lang];
-  const date = new Intl.DateTimeFormat(loc, {year:'numeric', month:'short', day:'numeric'}).format(d);
-  const wk = new Intl.DateTimeFormat(loc, {weekday:'short'}).format(d);
-  return `${date} · ${wk}`;
-}
 function filtered(){
   const q = query.trim().toLowerCase();
   return entries.filter(e => {
@@ -183,35 +225,87 @@ function filtered(){
     return hay.join(' ').toLowerCase().includes(q);
   });
 }
-function cardHTML(e){
-  const tag = `<span class="tag">${tagLabel(e.kind === 'brief' ? '简讯' : e.tag)}</span>`;
-  const meta = `<div class="meta"><span>${fmtDate(e.date)}</span>${tag}</div>`;
-  if (e.kind === 'brief')
-    return `<article class="card brief">${meta}<p>${textOf(e,'summary')}</p></article>`;
-  return `<article class="card">${meta}<h2>${textOf(e,'title')}</h2><p>${textOf(e,'summary')}</p></article>`;
+function dateParts(dstr){
+  const d = new Date(dstr + 'T12:00:00');
+  const loc = LOCALES[lang];
+  return {
+    day: String(d.getDate()).padStart(2, '0'),
+    ym: new Intl.DateTimeFormat(loc, {year:'numeric', month:'short'}).format(d),
+    wk: new Intl.DateTimeFormat(loc, {weekday:'short'}).format(d)
+  };
 }
+function cardHTML(e, idx){
+  const p = dateParts(e.date);
+  const no = 'N°' + String(idx + 1).padStart(2, '0');
+  const top = `<div class="top"><div class="dateblock"><span class="day">${p.day}</span><span class="ym">${p.ym}<br>${p.wk}</span></div><span class="no">${no}</span></div>`;
+  if (e.kind === 'brief')
+    return `<article class="card brief rv">${top}<span class="pill">${tagLabel('简讯')}</span><p>${textOf(e,'summary')}</p></article>`;
+  return `<article class="card rv">${top}<span class="pill">${tagLabel(e.tag)}</span><h2>${textOf(e,'title')}</h2><p>${textOf(e,'summary')}</p></article>`;
+}
+const revealObs = new IntersectionObserver(es => {
+  for (const en of es) if (en.isIntersecting) { en.target.classList.add('in'); revealObs.unobserve(en.target); }
+}, {rootMargin: '80px'});
+function colCount(){ return window.innerWidth >= 640 ? 2 : 1; }
 function render(reset){
   const list = filtered();
-  if (reset) { shown = 0; $('stream').innerHTML = ''; }
-  const next = list.slice(shown, shown + BATCH);
-  if (reset && list.length === 0) $('stream').innerHTML = `<div class="empty">${UI[lang].empty}</div>`;
-  $('stream').insertAdjacentHTML('beforeend', next.map(cardHTML).join(''));
+  const st = $('stream');
+  if (reset) {
+    shown = 0;
+    const n = colCount();
+    st.innerHTML = `<div class="cols">${'<div class="col"></div>'.repeat(n)}</div>`;
+    if (list.length === 0) { st.innerHTML = `<div class="empty">${UI[lang].empty}</div>`; return; }
+  }
+  const cols = st.querySelectorAll('.col');
+  if (!cols.length) return;
+  const next = list.slice(shown, shown + PAGE_SIZE);
+  next.forEach((e, i) => {
+    const html = cardHTML(e, shown + i);
+    cols[(shown + i) % cols.length].insertAdjacentHTML('beforeend', html);
+  });
   shown += next.length;
-  $('countLine').textContent = UI[lang].count(list.length);
+  st.querySelectorAll('.rv:not(.in)').forEach(c => revealObs.observe(c));
   if (reset) setTimeout(pump, 0);
+}
+function pump(){
+  let guard = 0;
+  while (guard++ < 12) {
+    if (shown >= filtered().length) break;
+    const r = $('sentinel').getBoundingClientRect();
+    if (r.top < window.innerHeight + 700) render(false); else break;
+  }
+}
+function countUp(el, target){
+  const t0 = performance.now(), dur = 900;
+  function step(t){
+    const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+    el.textContent = Math.round(target * e);
+    if (k < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+function runStats(){
+  if (statsDone || !entries.length) return;
+  statsDone = true;
+  countUp($('stEntries'), entries.length);
+  countUp($('stTags'), TAG_ZH.length);
+  countUp($('stLangs'), LANGS.length);
 }
 function renderChrome(){
   document.documentElement.lang = LOCALES[lang];
-  $('tagline').textContent = UI[lang].tagline;
-  $('q').placeholder = UI[lang].search;
+  $('h1a').textContent = UI[lang].hero[0];
+  $('h1b').textContent = UI[lang].hero[1];
+  $('intro').textContent = UI[lang].intro;
+  $('updNote').textContent = UI[lang].foot;
   $('footNote').textContent = UI[lang].foot;
-  $('marquee').textContent = (UI[lang].marquee.join('  ·  ') + '  ·  ').repeat(3);
-  const today = new Intl.DateTimeFormat(LOCALES[lang], {year:'numeric', month:'long', day:'numeric', weekday:'long'}).format(new Date());
-  $('todayLine').textContent = today;
+  $('q').placeholder = UI[lang].search;
+  $('ticker').textContent = (UI[lang].marquee.join('  ·  ') + '  ·  ').repeat(3);
+  $('stEntriesLab').textContent = UI[lang].stats[0];
+  $('stTagsLab').textContent = UI[lang].stats[1];
+  $('stLangsLab').textContent = UI[lang].stats[2];
   $('langs').innerHTML = LANGS.map(l =>
     `<button data-lang="${l}" class="${l === lang ? 'on' : ''}">${LANG_NAMES[l]}</button>`).join('');
   $('langs').querySelectorAll('button').forEach(b => b.onclick = () => {
-    lang = b.dataset.lang; localStorage.setItem('kb-lang', lang); renderChrome(); render(true); loadLang(lang);
+    lang = b.dataset.lang; localStorage.setItem('asgtg-digest-lang', lang); renderChrome(); render(true); loadLang(lang);
   });
   const chips = [['ALL', UI[lang].all], ...TAG_ZH.map(t => [t, tagLabel(t)]), ['BRIEF', UI[lang].brief]];
   $('chips').innerHTML = chips.map(([v, label]) =>
@@ -236,21 +330,19 @@ function flatten(data){
   out.sort((a, b) => b.date.localeCompare(a.date) || (a.kind === b.kind ? 0 : a.kind === 'item' ? -1 : 1));
   return out;
 }
-function pump(){
-  let guard = 0;
-  while (guard++ < 12) {
-    const total = filtered().length;
-    if (shown >= total) break;
-    const r = $('sentinel').getBoundingClientRect();
-    if (r.top < window.innerHeight + 700) render(false); else break;
-  }
-}
-$('themeBtn').onclick = () => { theme = theme === 'light' ? 'dark' : 'light'; localStorage.setItem('kb-theme', theme); applyTheme(); };
-$('q').addEventListener('input', e => { query = e.target.value; render(true); pump(); });
+$('themeBtn').onclick = () => { theme = theme === 'light' ? 'dark' : 'light'; localStorage.setItem('asgtg-digest-theme', theme); applyTheme(); };
+$('q').addEventListener('input', e => { query = e.target.value; render(true); });
 new IntersectionObserver(es => { if (es[0].isIntersecting) pump(); }, {rootMargin: '700px'}).observe($('sentinel'));
-window.addEventListener('scroll', () => pump(), {passive: true});
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const max = h.scrollHeight - h.clientHeight;
+  $('progress').style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+  pump();
+}, {passive: true});
+let lastCols = colCount();
+window.addEventListener('resize', () => { const n = colCount(); if (n !== lastCols) { lastCols = n; render(true); } });
 applyTheme(); renderChrome();
-fetch('news.json').then(r => r.json()).then(data => { entries = flatten(data); render(true); if (lang !== 'zh') loadLang(lang); })
+fetch('news.json').then(r => r.json()).then(data => { entries = flatten(data); render(true); runStats(); if (lang !== 'zh') loadLang(lang); })
   .catch(() => { $('stream').innerHTML = `<div class="empty">${UI[lang].empty}</div>`; });
 </script>
 </body>
