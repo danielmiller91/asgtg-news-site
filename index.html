@@ -5,12 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>跨境卖家小报</title>
 <meta name="description" content="跨境卖家小报：全球卖家一报看全。每周汇总各大跨境电商平台政策、关税、物流与合规动态。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'">
+<script>try{var _t=localStorage.getItem('asgtg-digest-theme');if(_t==='dark'||_t==='light')document.documentElement.dataset.theme=_t;}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+SC:wght@600;900&family=Noto+Serif+Thai:wght@600;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+SC:wght@600;900&family=Noto+Serif+Thai:wght@600;900&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{
-  --bg:#FAF8F5; --surface:#FFFFFF; --ink:#1C1C1F; --body:#3D3D42; --muted:#7A766E;
+  --bg:#FAF8F5; --surface:#FFFFFF; --ink:#1C1C1F; --body:#3D3D42; --muted:#6E6A61;
   --border:#E9E4DA; --chip:#F1EDE6; --chip-ink:#55534D; --accent:#d93a1e;
   --shadow:0 1px 2px rgba(28,28,31,.04),0 10px 28px -20px rgba(28,28,31,.28);
   --hdr:57px;
@@ -22,11 +25,11 @@ html[data-theme="dark"]{
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);
-  font-family:"Noto Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
   -webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
-.font-display{font-family:"Noto Serif SC","Songti SC",serif}
+.font-display{font-family:"Noto Serif SC","Noto Serif Thai","Songti SC",serif}
 .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
-#progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:60}
+#progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:100%;transform:scaleX(0);transform-origin:0 50%;z-index:60}
 header.site{position:sticky;top:0;z-index:50;height:var(--hdr);
   background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
   border-bottom:1px solid var(--border)}
@@ -38,7 +41,9 @@ header.site .sp{flex:1}
 .langs button,.theme-btn{border:1px solid var(--border);background:var(--surface);color:var(--muted);
   border-radius:999px;padding:6px 11px;font-size:12.5px;cursor:pointer}
 .langs button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600}
-.theme-btn{display:inline-flex;align-items:center;justify-content:center;width:33px;height:33px;padding:0;border-radius:50%}
+html[data-theme="dark"] .langs button.on{color:#26282E}
+.theme-btn{display:inline-flex;align-items:center;justify-content:center;width:33px;height:33px;padding:0;border-radius:50%;flex:none}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 .hero{position:relative;overflow:hidden;padding:56px 0 44px;border-bottom:1px solid var(--border)}
 .hero::before{content:'';position:absolute;inset:0;pointer-events:none;
@@ -52,25 +57,28 @@ header.site .sp{flex:1}
   font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.28em}
 .eyebrow .pulse{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pl 1.8s ease-in-out infinite}
 @keyframes pl{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 45%,transparent)}55%{box-shadow:0 0 0 7px transparent}}
-.hero h1{font-family:"Noto Serif SC","Songti SC",serif;font-weight:900;line-height:1.16;
+.hero h1{font-family:"Noto Serif SC","Noto Serif Thai","Songti SC",serif;font-weight:900;line-height:1.16;
   font-size:clamp(40px,7.5vw,64px);letter-spacing:.02em;margin-top:18px}
 .hero h1 .l2{color:var(--accent)}
 .hero .intro{margin-top:18px;max-width:640px;font-size:15.5px;line-height:1.85;color:var(--body)}
 .hero .upd{margin-top:14px;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);letter-spacing:.04em}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;max-width:640px}
 .stat{border-top:2px solid var(--ink);padding-top:10px}
-.stat .num{font-family:"Noto Serif SC",serif;font-weight:900;font-size:clamp(28px,4.5vw,38px);line-height:1}
+.stat .num{font-family:"Noto Serif SC","Noto Serif Thai",serif;font-weight:900;font-size:clamp(28px,4.5vw,38px);line-height:1}
 .stat .lab{margin-top:6px;font-size:12.5px;color:var(--muted);letter-spacing:.08em}
 .ticker{border-bottom:1px solid var(--border);overflow:hidden;white-space:nowrap;
   font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:var(--muted);
   padding:8px 0;text-transform:uppercase}
-.ticker-track{display:inline-block;padding-left:100%;animation:scroll 42s linear infinite}
-@keyframes scroll{to{transform:translateX(-100%)}}
+.ticker-track{display:inline-flex;will-change:transform;animation:scroll var(--tick-dur,60s) linear infinite}
+.ticker-track span{flex:none;padding-right:56px}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(-50%)}}
 .controls{position:sticky;top:var(--hdr);z-index:40;
   background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
   border-bottom:1px solid var(--border);padding:12px 0}
 .search{display:flex;align-items:center;gap:8px;background:var(--surface);
   border:1px solid var(--border);border-radius:999px;padding:8px 14px}
+.search:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent)}
 .search input{flex:1;border:none;outline:none;background:transparent;color:var(--ink);font-size:14px;min-width:0}
 .search svg{flex:none;opacity:.55}
 .chips{display:flex;gap:8px;margin-top:12px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
@@ -88,13 +96,14 @@ header.site .sp{flex:1}
 .card.brief{border-style:dashed}
 .card .top{display:flex;align-items:flex-start;gap:12px}
 .dateblock{display:flex;align-items:baseline;gap:9px}
-.dateblock .day{font-family:"Noto Serif SC",serif;font-weight:900;font-size:30px;line-height:1}
+.dateblock .day{font-family:"Noto Serif SC","Noto Serif Thai",serif;font-weight:900;font-size:30px;line-height:1}
 .dateblock .ym{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);line-height:1.5;letter-spacing:.03em}
 .card .no{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);letter-spacing:.06em}
 .card .pill{display:inline-block;margin-top:12px;background:var(--accent);color:#fff;border-radius:999px;
   padding:2.5px 10px;font-size:11.5px;letter-spacing:.05em}
+html[data-theme="dark"] .card:not(.brief) .pill{color:#26282E}
 .card.brief .pill{background:transparent;color:var(--accent);border:1px dashed var(--accent)}
-.card h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;line-height:1.5;font-weight:600;margin-top:10px}
+.card h2{font-family:"Noto Serif SC","Noto Serif Thai","Songti SC",serif;font-size:19px;line-height:1.5;font-weight:600;margin-top:10px}
 .card p{font-size:14px;line-height:1.85;color:var(--body);margin-top:8px}
 .card.brief p{margin-top:10px}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
@@ -102,8 +111,25 @@ header.site .sp{flex:1}
 .empty{text-align:center;color:var(--muted);padding:56px 0;font-size:14px}
 footer{border-top:1px solid var(--border);margin-top:26px;padding:22px 0 40px;
   font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-footer .b{font-family:"Noto Serif SC",serif;font-weight:900;color:var(--ink);letter-spacing:.05em}
+footer .b{font-family:"Noto Serif SC","Noto Serif Thai",serif;font-weight:900;color:var(--ink);letter-spacing:.05em}
 .sentinel{height:8px}
+@media (max-width:640px){
+  header.site .in{gap:8px;padding:0 12px}
+  .brand{font-size:16px;flex:none}
+  .langs{overflow-x:auto;scrollbar-width:none}
+  .langs::-webkit-scrollbar{display:none}
+  .langs button{padding:5px 8px;font-size:12px;flex:none}
+  .wrap{padding:0 14px}
+  .hero{padding:40px 0 34px}
+  .hero h1{font-size:34px}
+}
+@media (prefers-reduced-motion: reduce){
+  .ticker-track{animation:none}
+  .eyebrow .pulse{animation:none}
+  .rv{opacity:1;transform:none;transition:none}
+  .card::before{transition:none}
+  body{transition:none}
+}
 </style>
 </head>
 <body>
@@ -152,55 +178,80 @@ const TAG_I18N = {
 const UI = {
   zh:{hero:['全球卖家','一报看全'], intro:'汇总各大跨境电商平台的政策、关税、物流与合规动态，改写成一篇篇能独立看懂的新闻简讯，为全球卖家整理发布。',
       search:'搜索动态…', all:'全部', brief:'简讯', empty:'没有找到相关动态。',
+      cov:'本期覆盖 ', loadError:'加载失败，请检查网络后重试。', retry:'重试',
       foot:'每周日 20:00（美东时间）更新 · 北京时间周一 09:00（夏令时 08:00）',
       stats:['条动态','个分类','种语言'],
       marquee:['全球卖家一报看全','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','每周日更新']},
   en:{hero:['One feed for','sellers worldwide'], intro:'Platform policy, tariff, logistics and compliance updates from the major cross-border marketplaces, rewritten as standalone news briefs for sellers everywhere.',
       search:'Search updates…', all:'All', brief:'Briefs', empty:'No matching updates.',
+      cov:'Coverage ', loadError:'Failed to load. Check your connection and retry.', retry:'Retry',
       foot:'Updated Sundays 20:00 ET · Mondays 09:00 Beijing time (08:00 during daylight saving)',
       stats:['updates','categories','languages'],
       marquee:['One feed for sellers worldwide','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','Updated every Sunday']},
   id:{hero:['Satu kabar untuk','penjual di seluruh dunia'], intro:'Kabar kebijakan platform, kepabeanan, logistik, dan kepatuhan dari marketplace lintas batas utama, ditulis ulang sebagai berita singkat yang berdiri sendiri untuk penjual di mana pun.',
       search:'Cari berita…', all:'Semua', brief:'Berita Singkat', empty:'Tidak ada kabar yang cocok.',
+      cov:'Cakupan ', loadError:'Gagal memuat. Periksa koneksi lalu coba lagi.', retry:'Coba lagi',
       foot:'Diperbarui Minggu 20:00 ET · Senin 09:00 waktu Beijing (08:00 saat daylight saving)',
       stats:['kabar','kategori','bahasa'],
       marquee:['Satu kabar untuk penjual di seluruh dunia','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','Diperbarui setiap Minggu']},
   vi:{hero:['Một bản tin cho','người bán khắp thế giới'], intro:'Cập nhật chính sách nền tảng, thuế quan, logistics và tuân thủ từ các sàn thương mại điện tử xuyên biên giới lớn, được viết lại thành các bản tin ngắn độc lập cho người bán ở khắp nơi.',
       search:'Tìm kiếm tin…', all:'Tất cả', brief:'Tin ngắn', empty:'Không tìm thấy tin phù hợp.',
+      cov:'Kỳ này: ', loadError:'Tải thất bại. Kiểm tra kết nối rồi thử lại.', retry:'Thử lại',
       foot:'Cập nhật Chủ nhật 20:00 ET · Thứ Hai 09:00 giờ Bắc Kinh (08:00 vào mùa hè)',
       stats:['tin','mục','ngôn ngữ'],
       marquee:['Một bản tin cho người bán khắp thế giới','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','Cập nhật mỗi Chủ nhật']},
   th:{hero:['ข่าวเดียวสำหรับ','ผู้ขายทั่วโลก'], intro:'รวมข่าวนโยบายแพลตฟอร์ม ภาษีศุลกากร โลจิสติกส์ และการปฏิบัติตามกฎจากมาร์เก็ตเพลสข้ามพรมแดนหลัก เขียนใหม่เป็นข่าวสั้นที่อ่านเข้าใจได้ในตัวเอง สำหรับผู้ขายทั่วโลก',
       search:'ค้นหาข่าว…', all:'ทั้งหมด', brief:'ข่าวสั้น', empty:'ไม่พบข่าวที่ตรงกัน',
+      cov:'ครอบคลุม ', loadError:'โหลดไม่สำเร็จ โปรดตรวจการเชื่อมต่อแล้วลองใหม่', retry:'ลองใหม่',
       foot:'อัปเดตวันอาทิตย์ 20:00 ET · วันจันทร์ 09:00 เวลาปักกิ่ง (08:00 ช่วงออมแสง)',
       stats:['ข่าว','หมวด','ภาษา'],
-      marquee:['สำหรับผู้ขายทั่วโลก','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','อัปเดตทุกวันอาทิตย์']}
+      marquee:['ข่าวเดียวสำหรับผู้ขายทั่วโลก','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','อัปเดตทุกวันอาทิตย์']}
 };
 const LANG_NAMES = {zh:'中文', en:'EN', id:'ID', vi:'VI', th:'TH'};
-let lang = localStorage.getItem('asgtg-digest-lang') || 'zh';
+const store = {
+  get(k){ try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v){ try { localStorage.setItem(k, v); } catch (e) {} }
+};
+let lang = store.get('asgtg-digest-lang') || 'zh';
 if (!LANGS.includes(lang)) lang = 'zh';
-let theme = localStorage.getItem('asgtg-digest-theme') || 'light';
-let entries = [], activeTag = 'ALL', query = '', shown = 0, statsDone = false;
+let theme = store.get('asgtg-digest-theme') || document.documentElement.dataset.theme || 'light';
+let entries = [], activeTag = 'ALL', query = '', shown = 0, statsDone = false, curList = [];
+let coverageWeek = '';
 const PAGE_SIZE = 14;
 const $ = id => document.getElementById(id);
-const loadedLangs = new Set(['zh']);
+const REDUCED = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+function esc(s){
+  return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
 function keyOf(e){
+  if (e._k) return e._k;
   return e.kind === 'item' ? `${e.date}|${e.title}` : `${e.date}|${e.summary.slice(0,40)}`;
 }
+const i18nCache = {}, i18nState = {};
+function applyI18n(l){
+  const map = i18nCache[l];
+  if (!map) return;
+  for (const e of entries) {
+    const t = map[keyOf(e)];
+    if (t) { e.translations = e.translations || {}; e.translations[l] = t; }
+  }
+}
 function loadLang(l){
-  if (loadedLangs.has(l)) return;
-  loadedLangs.add(l);
-  fetch(`i18n/${l}.json`).then(r => r.json()).then(map => {
-    for (const e of entries) {
-      const t = map[keyOf(e)];
-      if (t) { e.translations = e.translations || {}; e.translations[l] = t; }
-    }
-    if (lang === l) render(true);
-  }).catch(() => {});
+  if (l === 'zh' || i18nState[l] === 'done') { applyI18n(l); return; }
+  if (i18nState[l] === 'loading') return;
+  i18nState[l] = 'loading';
+  fetch(`i18n/${l}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(map => {
+    i18nCache[l] = map; i18nState[l] = 'done'; applyI18n(l);
+    if (lang === l) renderKeep();
+  }).catch(() => { delete i18nState[l]; });
 }
 function applyTheme(){
   document.documentElement.dataset.theme = theme;
-  $('themeBtn').innerHTML = theme === 'light'
+  const btn = $('themeBtn');
+  btn.setAttribute('aria-label', theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
+  btn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+  btn.innerHTML = theme === 'light'
     ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>'
     : '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
 }
@@ -221,60 +272,90 @@ function filtered(){
     if (activeTag !== 'ALL' && activeTag !== 'BRIEF' && e.tag !== activeTag) return false;
     if (!q) return true;
     const hay = [e.title, e.summary];
-    if (e.translations) for (const l of LANGS) { const t = e.translations[l]; if (t) hay.push(t.title, t.summary); }
+    if (lang !== 'zh' && e.translations && e.translations[lang]) {
+      hay.push(e.translations[lang].title, e.translations[lang].summary);
+    }
     return hay.join(' ').toLowerCase().includes(q);
   });
 }
+const FMT = {};
 function dateParts(dstr){
   const d = new Date(dstr + 'T12:00:00');
-  const loc = LOCALES[lang];
+  if (isNaN(d)) return {day:'--', ym:'', wk:''};
+  if (!FMT[lang]) {
+    const loc = LOCALES[lang];
+    FMT[lang] = {
+      ym: new Intl.DateTimeFormat(loc, {year:'numeric', month:'short'}),
+      wk: new Intl.DateTimeFormat(loc, {weekday:'short'})
+    };
+  }
   return {
     day: String(d.getDate()).padStart(2, '0'),
-    ym: new Intl.DateTimeFormat(loc, {year:'numeric', month:'short'}).format(d),
-    wk: new Intl.DateTimeFormat(loc, {weekday:'short'}).format(d)
+    ym: FMT[lang].ym.format(d),
+    wk: FMT[lang].wk.format(d)
   };
 }
-function cardHTML(e, idx){
+function cardHTML(e){
   const p = dateParts(e.date);
-  const no = 'N°' + String(idx + 1).padStart(2, '0');
-  const top = `<div class="top"><div class="dateblock"><span class="day">${p.day}</span><span class="ym">${p.ym}<br>${p.wk}</span></div><span class="no">${no}</span></div>`;
+  const no = 'N°' + String(e._n || 0).padStart(2, '0');
+  const top = `<div class="top"><div class="dateblock"><span class="day">${p.day}</span><span class="ym">${esc(p.ym)}<br>${esc(p.wk)}</span></div><span class="no">${no}</span></div>`;
   if (e.kind === 'brief')
-    return `<article class="card brief rv">${top}<span class="pill">${tagLabel('简讯')}</span><p>${textOf(e,'summary')}</p></article>`;
-  return `<article class="card rv">${top}<span class="pill">${tagLabel(e.tag)}</span><h2>${textOf(e,'title')}</h2><p>${textOf(e,'summary')}</p></article>`;
+    return `<article class="card brief rv">${top}<span class="pill">${esc(tagLabel('简讯'))}</span><p>${esc(textOf(e,'summary'))}</p></article>`;
+  return `<article class="card rv">${top}<span class="pill">${esc(tagLabel(e.tag))}</span><h2>${esc(textOf(e,'title'))}</h2><p>${esc(textOf(e,'summary'))}</p></article>`;
 }
-const revealObs = new IntersectionObserver(es => {
+const revealObs = ('IntersectionObserver' in window) ? new IntersectionObserver(es => {
   for (const en of es) if (en.isIntersecting) { en.target.classList.add('in'); revealObs.unobserve(en.target); }
-}, {rootMargin: '80px'});
+}, {rootMargin: '80px'}) : null;
 function colCount(){ return window.innerWidth >= 640 ? 2 : 1; }
-function render(reset){
-  const list = filtered();
-  const st = $('stream');
-  if (reset) {
-    shown = 0;
-    const n = colCount();
-    st.innerHTML = `<div class="cols">${'<div class="col"></div>'.repeat(n)}</div>`;
-    if (list.length === 0) { st.innerHTML = `<div class="empty">${UI[lang].empty}</div>`; return; }
-  }
-  const cols = st.querySelectorAll('.col');
+function appendBatch(){
+  const cols = $('stream').querySelectorAll('.col');
   if (!cols.length) return;
-  const next = list.slice(shown, shown + PAGE_SIZE);
-  next.forEach((e, i) => {
-    const html = cardHTML(e, shown + i);
-    cols[(shown + i) % cols.length].insertAdjacentHTML('beforeend', html);
-  });
+  const next = curList.slice(shown, shown + PAGE_SIZE);
+  if (!next.length) return;
+  const heights = Array.from(cols, c => c.offsetHeight);
+  for (const e of next) {
+    let ci = 0;
+    for (let i = 1; i < cols.length; i++) if (heights[i] < heights[ci]) ci = i;
+    const tmp = document.createElement('template');
+    tmp.innerHTML = cardHTML(e).trim();
+    const node = tmp.content.firstElementChild;
+    cols[ci].appendChild(node);
+    heights[ci] = cols[ci].offsetHeight;
+  }
   shown += next.length;
-  st.querySelectorAll('.rv:not(.in)').forEach(c => revealObs.observe(c));
-  if (reset) setTimeout(pump, 0);
+  $('stream').querySelectorAll('.rv:not(.in)').forEach(c => {
+    if (REDUCED || !revealObs) c.classList.add('in'); else revealObs.observe(c);
+  });
+}
+function render(reset, keepShown){
+  curList = filtered();
+  const st = $('stream');
+  if (!reset) { appendBatch(); return; }
+  if (revealObs) revealObs.disconnect();
+  const keep = keepShown ? Math.min(keepShown, curList.length) : 0;
+  shown = 0;
+  if (!curList.length) { st.innerHTML = `<div class="empty">${esc(UI[lang].empty)}</div>`; return; }
+  const n = colCount();
+  st.innerHTML = `<div class="cols">${'<div class="col"></div>'.repeat(n)}</div>`;
+  appendBatch();
+  while (shown < keep) appendBatch();
+  if (!keep) setTimeout(pump, 0);
+}
+function renderKeep(){
+  const y = window.scrollY, keep = shown;
+  render(true, keep);
+  window.scrollTo(0, y);
 }
 function pump(){
   let guard = 0;
   while (guard++ < 12) {
-    if (shown >= filtered().length) break;
+    if (shown >= curList.length) break;
     const r = $('sentinel').getBoundingClientRect();
-    if (r.top < window.innerHeight + 700) render(false); else break;
+    if (r.top < window.innerHeight + 700) appendBatch(); else break;
   }
 }
 function countUp(el, target){
+  if (REDUCED) { el.textContent = target; return; }
   const t0 = performance.now(), dur = 900;
   function step(t){
     const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
@@ -287,63 +368,122 @@ function runStats(){
   if (statsDone || !entries.length) return;
   statsDone = true;
   countUp($('stEntries'), entries.length);
-  countUp($('stTags'), TAG_ZH.length);
+  const tagCount = new Set(entries.filter(e => e.kind === 'item').map(e => e.tag).filter(Boolean)).size;
+  countUp($('stTags'), tagCount || TAG_ZH.length);
   countUp($('stLangs'), LANGS.length);
 }
-function renderChrome(){
+function presentTags(){
+  const seen = new Set(entries.filter(e => e.kind === 'item').map(e => e.tag).filter(Boolean));
+  const ordered = TAG_ZH.filter(t => seen.has(t));
+  for (const t of seen) if (!ordered.includes(t)) ordered.push(t);
+  return ordered.length ? ordered : TAG_ZH.slice();
+}
+function buildChrome(){
+  $('langs').innerHTML = LANGS.map(l =>
+    `<button data-lang="${l}">${LANG_NAMES[l]}</button>`).join('');
+  $('langs').querySelectorAll('button').forEach(b => b.onclick = () => {
+    if (b.dataset.lang === lang) return;
+    lang = b.dataset.lang; store.set('asgtg-digest-lang', lang);
+    updateChrome(); render(true); loadLang(lang);
+  });
+  const chips = [['ALL'], ...presentTags().map(t => [t]), ['BRIEF']];
+  $('chips').innerHTML = chips.map(([v]) =>
+    `<button class="chip" data-tag="${esc(v)}"></button>`).join('');
+  $('chips').querySelectorAll('button').forEach(b => b.onclick = () => {
+    activeTag = b.dataset.tag; updateChrome(); render(true);
+  });
+}
+function updateChrome(){
   document.documentElement.lang = LOCALES[lang];
   $('h1a').textContent = UI[lang].hero[0];
   $('h1b').textContent = UI[lang].hero[1];
   $('intro').textContent = UI[lang].intro;
-  $('updNote').textContent = UI[lang].foot;
+  $('updNote').textContent = coverageWeek ? UI[lang].cov + coverageWeek : UI[lang].foot;
   $('footNote').textContent = UI[lang].foot;
   $('q').placeholder = UI[lang].search;
-  $('ticker').textContent = (UI[lang].marquee.join('  ·  ') + '  ·  ').repeat(3);
+  $('q').setAttribute('aria-label', UI[lang].search);
+  const t = UI[lang].marquee.join('  ·  ') + '  ·  ';
+  $('ticker').innerHTML = `<span>${esc(t)}</span><span>${esc(t)}</span>`;
+  $('ticker').style.setProperty('--tick-dur', Math.max(24, Math.round(t.length * 0.55)) + 's');
   $('stEntriesLab').textContent = UI[lang].stats[0];
   $('stTagsLab').textContent = UI[lang].stats[1];
   $('stLangsLab').textContent = UI[lang].stats[2];
-  $('langs').innerHTML = LANGS.map(l =>
-    `<button data-lang="${l}" class="${l === lang ? 'on' : ''}">${LANG_NAMES[l]}</button>`).join('');
-  $('langs').querySelectorAll('button').forEach(b => b.onclick = () => {
-    lang = b.dataset.lang; localStorage.setItem('asgtg-digest-lang', lang); renderChrome(); render(true); loadLang(lang);
+  $('langs').querySelectorAll('button').forEach(b => {
+    const on = b.dataset.lang === lang;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
   });
-  const chips = [['ALL', UI[lang].all], ...TAG_ZH.map(t => [t, tagLabel(t)]), ['BRIEF', UI[lang].brief]];
-  $('chips').innerHTML = chips.map(([v, label]) =>
-    `<button class="chip ${activeTag === v ? 'on' : ''}" data-tag="${v}">${label}</button>`).join('');
-  $('chips').querySelectorAll('button').forEach(b => b.onclick = () => {
-    activeTag = b.dataset.tag; renderChrome(); render(true);
+  $('chips').querySelectorAll('button').forEach(b => {
+    const v = b.dataset.tag;
+    b.textContent = v === 'ALL' ? UI[lang].all : v === 'BRIEF' ? UI[lang].brief : tagLabel(v);
+    const on = activeTag === v;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
   });
 }
+const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 function flatten(data){
   const out = [];
   for (const ed of data.editions || []) {
     const weekStart = (ed.week || '').split('~')[0].trim();
-    for (const it of ed.items || [])
-      out.push({kind:'item', date: it.date, tag: it.tag, title: it.title || '', summary: it.summary || '', translations: it.translations || null});
+    for (const it of ed.items || []) {
+      if (!it.date || !DATE_RE.test(it.date)) { console.warn('skip item with bad date:', it.title); continue; }
+      out.push({kind:'item', date: it.date, tag: it.tag || '', title: it.title || '', summary: it.summary || '', translations: it.translations || null, _k: it._k || null});
+    }
     for (const b of ed.briefs || []) {
-      if (typeof b === 'string')
-        out.push({kind:'brief', date: weekStart, tag:'简讯', title:'', summary: b, translations: null});
-      else
-        out.push({kind:'brief', date: b.date || weekStart, tag:'简讯', title:'', summary: b.summary || '', translations: b.translations || null});
+      if (typeof b === 'string') {
+        out.push({kind:'brief', date: weekStart, tag:'简讯', title:'', summary: b, translations: null, _k: null});
+      } else {
+        const d = b.date || weekStart;
+        if (!DATE_RE.test(d)) { console.warn('skip brief with bad date:', (b.summary || '').slice(0, 30)); continue; }
+        out.push({kind:'brief', date: d, tag:'简讯', title:'', summary: b.summary || '', translations: b.translations || null, _k: b._k || null});
+      }
     }
   }
   out.sort((a, b) => b.date.localeCompare(a.date) || (a.kind === b.kind ? 0 : a.kind === 'item' ? -1 : 1));
+  out.forEach((e, i) => { e._n = i + 1; });
   return out;
 }
-$('themeBtn').onclick = () => { theme = theme === 'light' ? 'dark' : 'light'; localStorage.setItem('asgtg-digest-theme', theme); applyTheme(); };
-$('q').addEventListener('input', e => { query = e.target.value; render(true); });
-new IntersectionObserver(es => { if (es[0].isIntersecting) pump(); }, {rootMargin: '700px'}).observe($('sentinel'));
+function loadNews(){
+  fetch('news.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(data => {
+    entries = flatten(data);
+    coverageWeek = (data.editions && data.editions[0] && data.editions[0].week) || '';
+    buildChrome(); updateChrome(); render(true); runStats();
+    if (lang !== 'zh') { applyI18n(lang); loadLang(lang); }
+  }).catch(() => {
+    $('stream').innerHTML = `<div class="empty">${esc(UI[lang].loadError)}<br><button class="chip" id="retryBtn" style="margin-top:14px">${esc(UI[lang].retry)}</button></div>`;
+    const rb = $('retryBtn');
+    if (rb) rb.onclick = loadNews;
+  });
+}
+$('themeBtn').onclick = () => { theme = theme === 'light' ? 'dark' : 'light'; store.set('asgtg-digest-theme', theme); applyTheme(); };
+let qTimer = null;
+$('q').addEventListener('input', e => {
+  const v = e.target.value;
+  clearTimeout(qTimer);
+  qTimer = setTimeout(() => { query = v; render(true); }, 150);
+});
+if ('IntersectionObserver' in window) {
+  new IntersectionObserver(es => { if (es[0].isIntersecting) pump(); }, {rootMargin: '700px'}).observe($('sentinel'));
+}
+let ticking = false;
 window.addEventListener('scroll', () => {
-  const h = document.documentElement;
-  const max = h.scrollHeight - h.clientHeight;
-  $('progress').style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
-  pump();
+  if (ticking) return;
+  ticking = true;
+  requestAnimationFrame(() => {
+    ticking = false;
+    const h = document.documentElement;
+    const max = h.scrollHeight - h.clientHeight;
+    $('progress').style.transform = `scaleX(${max > 0 ? h.scrollTop / max : 0})`;
+    pump();
+  });
 }, {passive: true});
 let lastCols = colCount();
-window.addEventListener('resize', () => { const n = colCount(); if (n !== lastCols) { lastCols = n; render(true); } });
-applyTheme(); renderChrome();
-fetch('news.json').then(r => r.json()).then(data => { entries = flatten(data); render(true); runStats(); if (lang !== 'zh') loadLang(lang); })
-  .catch(() => { $('stream').innerHTML = `<div class="empty">${UI[lang].empty}</div>`; });
+window.addEventListener('resize', () => {
+  const n = colCount();
+  if (n !== lastCols) { lastCols = n; render(true, shown); }
+});
+applyTheme(); buildChrome(); updateChrome(); loadNews();
 </script>
 </body>
 </html>
