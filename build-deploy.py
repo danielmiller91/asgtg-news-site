@@ -8,6 +8,7 @@ deploy/i18n/<lang>.json - {key: {title, summary}} per language. Keys are
                           the page reads `_k` from deploy/news.json, so keys never have to
                           be recomputed in JS (no cross-language slicing mismatches).
 deploy/index.html       - copy of index.html
+deploy/{favicon.svg,apple-touch-icon.png,robots.txt,sitemap.xml,og-image.png} - copied from the project root if present
 
 Validation: structure, required fields and key uniqueness are checked for ALL records
 (not only translated ones). Any error aborts the build with a clear message and writes
@@ -112,8 +113,12 @@ def main():
             with open(os.path.join(tmp, 'i18n', f'{l}.json'), 'w', encoding='utf-8') as f:
                 json.dump(i18n[l], f, ensure_ascii=False, separators=(',', ':'))
         shutil.copy(os.path.join(SITE, 'index.html'), os.path.join(tmp, 'index.html'))
+        favicons = [f for f in ('favicon.svg', 'apple-touch-icon.png', 'robots.txt', 'sitemap.xml', 'og-image.png')
+                    if os.path.exists(os.path.join(SITE, f))]
+        for f in favicons:
+            shutil.copy(os.path.join(SITE, f), os.path.join(tmp, f))
         os.makedirs(os.path.join(DEPLOY, 'i18n'), exist_ok=True)
-        for rel in ['news.json', 'index.html'] + [f'i18n/{l}.json' for l in LANGS]:
+        for rel in ['news.json', 'index.html'] + favicons + [f'i18n/{l}.json' for l in LANGS]:
             os.replace(os.path.join(tmp, rel), os.path.join(DEPLOY, rel))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

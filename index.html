@@ -3,8 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>跨境卖家小报</title>
-<meta name="description" content="跨境卖家小报：全球卖家一报看全。每周汇总各大跨境电商平台政策、关税、物流与合规动态。">
+<title>跨境卖家小报｜每周跨境电商平台政策、关税、物流与合规动态</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="跨境卖家小报每周汇总 Amazon、TikTok Shop、Shopee、Tokopedia 等跨境电商平台的政策、关税、物流与合规动态，改写为可独立阅读的新闻简讯，每周日更新，提供中英印越泰五种语言。">
+<link rel="canonical" href="https://asgtg-news-site.vercel.app/">
+<link rel="preload" href="news.json" as="fetch" crossorigin="anonymous">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="跨境卖家小报">
+<meta property="og:title" content="跨境卖家小报｜每周跨境电商平台政策、关税、物流与合规动态">
+<meta property="og:description" content="每周汇总 Amazon、TikTok Shop、Shopee、Tokopedia 等跨境电商平台的政策、关税、物流与合规动态，为全球卖家整理成新闻简讯。">
+<meta property="og:url" content="https://asgtg-news-site.vercel.app/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://asgtg-news-site.vercel.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="跨境卖家小报">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="跨境卖家小报｜每周跨境电商平台政策、关税、物流与合规动态">
+<meta name="twitter:description" content="每周汇总 Amazon、TikTok Shop、Shopee、Tokopedia 等跨境电商平台的政策、关税、物流与合规动态，为全球卖家整理成新闻简讯。">
+<meta name="twitter:image" content="https://asgtg-news-site.vercel.app/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://asgtg-news-site.vercel.app/#org","name":"跨境卖家小报","url":"https://asgtg-news-site.vercel.app/","logo":{"@type":"ImageObject","url":"https://asgtg-news-site.vercel.app/apple-touch-icon.png","width":180,"height":180}},
+{"@type":"WebSite","@id":"https://asgtg-news-site.vercel.app/#website","name":"跨境卖家小报","url":"https://asgtg-news-site.vercel.app/","description":"每周汇总各大跨境电商平台的政策、关税、物流与合规动态的新闻简讯。","inLanguage":["zh-CN","en","id","vi","th"],"publisher":{"@id":"https://asgtg-news-site.vercel.app/#org"}},
+{"@type":"CollectionPage","@id":"https://asgtg-news-site.vercel.app/#webpage","url":"https://asgtg-news-site.vercel.app/","name":"跨境卖家小报｜每周跨境电商平台政策、关税、物流与合规动态","inLanguage":"zh-CN","isPartOf":{"@id":"https://asgtg-news-site.vercel.app/#website"},"publisher":{"@id":"https://asgtg-news-site.vercel.app/#org"},"about":["跨境电商","电商平台政策","关税","物流","合规"]}
+]}
+</script>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'">
 <script>try{var _t=localStorage.getItem('asgtg-digest-theme');if(_t==='dark'||_t==='light')document.documentElement.dataset.theme=_t;}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,6 +78,18 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
     linear-gradient(90deg,color-mix(in srgb,var(--ink) 4%,transparent) 1px,transparent 1px);
   background-size:auto,44px 44px,44px 44px}
 .hero .in{position:relative}
+@media (min-width:900px){
+  .hero .in{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:46px;align-items:start}
+}
+.rail{border-top:2px solid var(--ink);padding-top:12px}
+@media (max-width:899px){.rail{margin-top:34px}}
+.rail .rlab{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.24em;color:var(--accent)}
+.rail ul{list-style:none}
+.rail li{border-bottom:1px solid var(--border);padding:11px 0;cursor:pointer}
+.rail li:last-child{border-bottom:none;padding-bottom:2px}
+.rail .rd{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);letter-spacing:.05em}
+.rail .rt{font-family:"Noto Serif SC","Noto Serif Thai","Songti SC",serif;font-weight:600;font-size:15.5px;line-height:1.55;margin-top:3px}
+.rail li:hover .rt{color:var(--accent)}
 .eyebrow{display:flex;align-items:center;gap:9px;color:var(--accent);
   font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.28em}
 .eyebrow .pulse{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pl 1.8s ease-in-out infinite}
@@ -69,6 +106,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .ticker{border-bottom:1px solid var(--border);overflow:hidden;white-space:nowrap;
   font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:var(--muted);
   padding:8px 0;text-transform:uppercase}
+.ticker .tickwrap{overflow:hidden}
 .ticker-track{display:inline-flex;will-change:transform;animation:scroll var(--tick-dur,60s) linear infinite}
 .ticker-track span{flex:none;padding-right:56px}
 .ticker:hover .ticker-track{animation-play-state:paused}
@@ -112,6 +150,9 @@ html[data-theme="dark"] .card:not(.brief) .pill{color:#26282E}
 footer{border-top:1px solid var(--border);margin-top:26px;padding:22px 0 40px;
   font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer .b{font-family:"Noto Serif SC","Noto Serif Thai",serif;font-weight:900;color:var(--ink);letter-spacing:.05em}
+footer .id{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px}
+footer .by::before{content:"·";margin-right:8px}
+footer .by a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent)}
 .sentinel{height:8px}
 @media (max-width:640px){
   header.site .in{gap:8px;padding:0 12px}
@@ -141,17 +182,20 @@ footer .b{font-family:"Noto Serif SC","Noto Serif Thai",serif;font-weight:900;co
   <button class="theme-btn" id="themeBtn" aria-label="theme"></button>
 </div></header>
 <section class="hero"><div class="wrap in">
+  <div class="hmain">
   <div class="eyebrow"><span class="pulse"></span>NEWS FEED</div>
-  <h1><span id="h1a"></span><br><span class="l2" id="h1b"></span></h1>
-  <p class="intro" id="intro"></p>
-  <div class="upd" id="updNote"></div>
+  <h1><span id="h1a">全球卖家</span><br><span class="l2" id="h1b">一报看全</span></h1>
+  <p class="intro" id="intro">汇总各大跨境电商平台的政策、关税、物流与合规动态，改写成一篇篇能独立看懂的新闻简讯，为全球卖家整理发布。</p>
+  <div class="upd" id="updNote">每周日 20:00（美东时间）更新 · 北京时间周一 09:00（夏令时 08:00）</div>
   <div class="stats">
     <div class="stat"><div class="num" id="stEntries">0</div><div class="lab" id="stEntriesLab"></div></div>
     <div class="stat"><div class="num" id="stTags">0</div><div class="lab" id="stTagsLab"></div></div>
     <div class="stat"><div class="num" id="stLangs">0</div><div class="lab" id="stLangsLab"></div></div>
   </div>
+  </div>
+  <aside class="rail" id="rail" aria-label="latest updates"></aside>
 </div></section>
-<div class="ticker"><span class="ticker-track" id="ticker"></span></div>
+<div class="ticker"><div class="wrap tickwrap"><span class="ticker-track" id="ticker"></span></div></div>
 <div class="controls"><div class="wrap">
   <label class="search">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
@@ -160,9 +204,9 @@ footer .b{font-family:"Noto Serif SC","Noto Serif Thai",serif;font-weight:900;co
   <div class="chips" id="chips"></div>
 </div></div>
 <div class="wrap">
-  <main id="stream"></main>
+  <main id="stream"><noscript><div class="empty">本页新闻列表需要启用 JavaScript 才能显示。</div></noscript></main>
   <div class="sentinel" id="sentinel"></div>
-  <footer><span class="b">跨境卖家小报</span><span id="footNote"></span></footer>
+  <footer><span class="id"><span class="b">跨境卖家小报</span><span class="by" id="byLine">由 <a href="https://getchrovia.com" target="_blank" rel="noopener">Chrovia</a> 出品</span></span><span id="footNote">每周日 20:00（美东时间）更新 · 北京时间周一 09:00（夏令时 08:00）</span></footer>
 </div>
 <script>
 const LANGS = ['zh','en','id','vi','th'];
@@ -180,30 +224,35 @@ const UI = {
       search:'搜索动态…', all:'全部', brief:'简讯', empty:'没有找到相关动态。',
       cov:'本期覆盖 ', loadError:'加载失败，请检查网络后重试。', retry:'重试',
       foot:'每周日 20:00（美东时间）更新 · 北京时间周一 09:00（夏令时 08:00）',
+      by:'由 <a href="https://getchrovia.com" target="_blank" rel="noopener">Chrovia</a> 出品',
       stats:['条动态','个分类','种语言'],
       marquee:['全球卖家一报看全','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','每周日更新']},
   en:{hero:['One feed for','sellers worldwide'], intro:'Platform policy, tariff, logistics and compliance updates from the major cross-border marketplaces, rewritten as standalone news briefs for sellers everywhere.',
       search:'Search updates…', all:'All', brief:'Briefs', empty:'No matching updates.',
       cov:'Coverage ', loadError:'Failed to load. Check your connection and retry.', retry:'Retry',
       foot:'Updated Sundays 20:00 ET · Mondays 09:00 Beijing time (08:00 during daylight saving)',
+      by:'Published by <a href="https://getchrovia.com" target="_blank" rel="noopener">Chrovia</a>',
       stats:['updates','categories','languages'],
       marquee:['One feed for sellers worldwide','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','Updated every Sunday']},
   id:{hero:['Satu kabar untuk','penjual di seluruh dunia'], intro:'Kabar kebijakan platform, kepabeanan, logistik, dan kepatuhan dari marketplace lintas batas utama, ditulis ulang sebagai berita singkat yang berdiri sendiri untuk penjual di mana pun.',
       search:'Cari berita…', all:'Semua', brief:'Berita Singkat', empty:'Tidak ada kabar yang cocok.',
       cov:'Cakupan ', loadError:'Gagal memuat. Periksa koneksi lalu coba lagi.', retry:'Coba lagi',
       foot:'Diperbarui Minggu 20:00 ET · Senin 09:00 waktu Beijing (08:00 saat daylight saving)',
+      by:'Diterbitkan oleh <a href="https://getchrovia.com" target="_blank" rel="noopener">Chrovia</a>',
       stats:['kabar','kategori','bahasa'],
       marquee:['Satu kabar untuk penjual di seluruh dunia','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','Diperbarui setiap Minggu']},
   vi:{hero:['Một bản tin cho','người bán khắp thế giới'], intro:'Cập nhật chính sách nền tảng, thuế quan, logistics và tuân thủ từ các sàn thương mại điện tử xuyên biên giới lớn, được viết lại thành các bản tin ngắn độc lập cho người bán ở khắp nơi.',
       search:'Tìm kiếm tin…', all:'Tất cả', brief:'Tin ngắn', empty:'Không tìm thấy tin phù hợp.',
       cov:'Kỳ này: ', loadError:'Tải thất bại. Kiểm tra kết nối rồi thử lại.', retry:'Thử lại',
       foot:'Cập nhật Chủ nhật 20:00 ET · Thứ Hai 09:00 giờ Bắc Kinh (08:00 vào mùa hè)',
+      by:'Xuất bản bởi <a href="https://getchrovia.com" target="_blank" rel="noopener">Chrovia</a>',
       stats:['tin','mục','ngôn ngữ'],
       marquee:['Một bản tin cho người bán khắp thế giới','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','Cập nhật mỗi Chủ nhật']},
   th:{hero:['ข่าวเดียวสำหรับ','ผู้ขายทั่วโลก'], intro:'รวมข่าวนโยบายแพลตฟอร์ม ภาษีศุลกากร โลจิสติกส์ และการปฏิบัติตามกฎจากมาร์เก็ตเพลสข้ามพรมแดนหลัก เขียนใหม่เป็นข่าวสั้นที่อ่านเข้าใจได้ในตัวเอง สำหรับผู้ขายทั่วโลก',
       search:'ค้นหาข่าว…', all:'ทั้งหมด', brief:'ข่าวสั้น', empty:'ไม่พบข่าวที่ตรงกัน',
       cov:'ครอบคลุม ', loadError:'โหลดไม่สำเร็จ โปรดตรวจการเชื่อมต่อแล้วลองใหม่', retry:'ลองใหม่',
       foot:'อัปเดตวันอาทิตย์ 20:00 ET · วันจันทร์ 09:00 เวลาปักกิ่ง (08:00 ช่วงออมแสง)',
+      by:'เผยแพร่โดย <a href="https://getchrovia.com" target="_blank" rel="noopener">Chrovia</a>',
       stats:['ข่าว','หมวด','ภาษา'],
       marquee:['ข่าวเดียวสำหรับผู้ขายทั่วโลก','Amazon · TikTok Shop · Shopee · Walmart · eBay · Tokopedia','อัปเดตทุกวันอาทิตย์']}
 };
@@ -298,7 +347,7 @@ function dateParts(dstr){
 function cardHTML(e){
   const p = dateParts(e.date);
   const no = 'N°' + String(e._n || 0).padStart(2, '0');
-  const top = `<div class="top"><div class="dateblock"><span class="day">${p.day}</span><span class="ym">${esc(p.ym)}<br>${esc(p.wk)}</span></div><span class="no">${no}</span></div>`;
+  const top = `<div class="top"><time class="dateblock" datetime="${esc(e.date)}"><span class="day">${p.day}</span><span class="ym">${esc(p.ym)}<br>${esc(p.wk)}</span></time><span class="no">${no}</span></div>`;
   if (e.kind === 'brief')
     return `<article class="card brief rv">${top}<span class="pill">${esc(tagLabel('简讯'))}</span><p>${esc(textOf(e,'summary'))}</p></article>`;
   return `<article class="card rv">${top}<span class="pill">${esc(tagLabel(e.tag))}</span><h2>${esc(textOf(e,'title'))}</h2><p>${esc(textOf(e,'summary'))}</p></article>`;
@@ -327,7 +376,22 @@ function appendBatch(){
     if (REDUCED || !revealObs) c.classList.add('in'); else revealObs.observe(c);
   });
 }
+const RAIL_LAB = {zh:'最新动态', en:'LATEST', id:'TERBARU', vi:'MỚI NHẤT', th:'ล่าสุด'};
+function renderRail(){
+  const rail = $('rail');
+  if (!rail) return;
+  const items = entries.filter(e => e.kind === 'item').slice(0, 4);
+  if (!items.length) { rail.innerHTML = ''; rail.style.display = 'none'; return; }
+  rail.style.display = '';
+  rail.innerHTML = `<div class="rlab">${esc(RAIL_LAB[lang])}</div><ul>` +
+    items.map(e => `<li><div class="rd">${esc(e.date)}</div><div class="rt">${esc(textOf(e, 'title'))}</div></li>`).join('') + `</ul>`;
+  rail.querySelectorAll('li').forEach(li => li.onclick = () => {
+    const st = $('stream');
+    if (st) st.scrollIntoView({behavior: REDUCED ? 'auto' : 'smooth'});
+  });
+}
 function render(reset, keepShown){
+  renderRail();
   curList = filtered();
   const st = $('stream');
   if (!reset) { appendBatch(); return; }
@@ -400,6 +464,7 @@ function updateChrome(){
   $('intro').textContent = UI[lang].intro;
   $('updNote').textContent = coverageWeek ? UI[lang].cov + coverageWeek : UI[lang].foot;
   $('footNote').textContent = UI[lang].foot;
+  $('byLine').innerHTML = UI[lang].by;
   $('q').placeholder = UI[lang].search;
   $('q').setAttribute('aria-label', UI[lang].search);
   const t = UI[lang].marquee.join('  ·  ') + '  ·  ';
