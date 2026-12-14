@@ -1,6 +1,443 @@
 {
- "coverage": "2026-11-26 至 2026-12-03",
+ "coverage": "2026-12-07 至 2026-12-13",
  "editions": [
+  {
+   "week": "2026-12-07 ~ 2026-12-13",
+   "coverage": "2026-12-07 至 2026-12-13",
+   "items": [
+    {
+     "date": "2026-12-08",
+     "source": "ASGTG Alerts",
+     "tag": "合规",
+     "title": "亚马逊美国站要求部分品牌商品在 12 月 22 日前补交供应链文件，未补交的商品将被停用",
+     "summary": "亚马逊美国站近期向部分卖家发出供应链文件通知，要求指定品牌商品在 2026 年 12 月 22 日前提交文件，否则相关商品将被停用。通知要求的文件包括近期发票，单份发票须覆盖至少 300 件商品，并附供应商联系方式。多名卖家表示，自己从未经营的商品也收到了同类通知。亚马逊账户健康团队已承认，部分通知属于误发。收到通知的卖家应先核对通知涉及的商品是否与自己的在售目录一致，再决定补交文件或申诉，不要对未经营的商品盲目提交材料。",
+     "translations": {
+      "en": {
+       "title": "Amazon US requires supply-chain documents for some branded listings by December 22 or they will be deactivated",
+       "summary": "Amazon US has sent supply-chain document notices to some sellers, requiring documents for specified branded listings by December 22, 2026, or the listings will be deactivated. The requested documents include recent invoices, each covering at least 300 units, plus supplier contact details. Several sellers say they received notices for products they do not sell. Amazon's Account Health team has acknowledged that some notices were sent in error. Sellers who receive a notice should first check whether the listed products match their actual catalog before submitting documents or appealing, and should not blindly file paperwork for products they do not carry."
+      },
+      "id": {
+       "title": "Amazon AS mewajibkan dokumen rantai pasok untuk sebagian listing bermerek sebelum 22 Desember atau listing dinonaktifkan",
+       "summary": "Amazon AS telah mengirim pemberitahuan dokumen rantai pasok kepada sebagian penjual, mewajibkan dokumen untuk listing bermerek tertentu paling lambat 22 Desember 2026, atau listing akan dinonaktifkan. Dokumen yang diminta mencakup faktur terbaru, masing-masing mencakup setidaknya 300 unit, beserta kontak pemasok. Beberapa penjual mengatakan menerima pemberitahuan untuk produk yang tidak mereka jual. Tim Account Health Amazon mengakui sebagian pemberitahuan terkirim karena kesalahan. Penjual yang menerima pemberitahuan sebaiknya memeriksa dulu apakah produk yang tercantum sesuai katalog mereka sebelum mengirim dokumen atau mengajukan banding, dan tidak mengirim berkas secara membabi buta untuk produk yang tidak mereka jual."
+      },
+      "vi": {
+       "title": "Amazon Mỹ yêu cầu nộp tài liệu chuỗi cung ứng cho một số listing có thương hiệu trước ngày 22 tháng 12, nếu không sẽ bị vô hiệu hóa",
+       "summary": "Amazon Mỹ đã gửi thông báo tài liệu chuỗi cung ứng cho một số người bán, yêu cầu nộp tài liệu cho các listing có thương hiệu được chỉ định chậm nhất ngày 22 tháng 12 năm 2026, nếu không listing sẽ bị vô hiệu hóa. Tài liệu yêu cầu gồm hóa đơn gần đây, mỗi hóa đơn bao phủ ít nhất 300 sản phẩm, kèm thông tin liên hệ nhà cung cấp. Nhiều người bán cho biết họ nhận thông báo cho sản phẩm mình không hề bán. Đội Account Health của Amazon thừa nhận một số thông báo được gửi do lỗi. Người bán nhận thông báo nên kiểm tra trước xem sản phẩm nêu trong thông báo có khớp danh mục đang bán hay không rồi mới nộp tài liệu hoặc khiếu nại, không nên nộp hồ sơ mù quáng cho sản phẩm mình không kinh doanh."
+      },
+      "th": {
+       "title": "Amazon สหรัฐฯ กำหนดให้ส่งเอกสารห่วงโซ่อุปทานสำหรับสินค้าแบรนด์บางรายการภายใน 22 ธันวาคม มิฉะนั้นจะถูกระงับ",
+       "summary": "Amazon สหรัฐฯ ได้ส่งหนังสือแจ้งเอกสารห่วงโซ่อุปทานถึงผู้ขายบางราย โดยกำหนดให้ส่งเอกสารสำหรับสินค้าแบรนด์ที่ระบุภายในวันที่ 22 ธันวาคม 2026 มิฉะนั้นสินค้าจะถูกระงับ เอกสารที่ต้องส่งรวมถึงใบกำกับสินค้าล่าสุด ซึ่งแต่ละฉบับต้องครอบคลุมอย่างน้อย 300 ชิ้น พร้อมข้อมูลติดต่อซัพพลายเออร์ ผู้ขายหลายรายระบุว่าได้รับหนังสือแจ้งสำหรับสินค้าที่ตนไม่ได้ขาย ทีม Account Health ของ Amazon ยอมรับว่าหนังสือแจ้งบางฉบับถูกส่งผิดพลาด ผู้ขายที่ได้รับแจ้งควรตรวจสอบก่อนว่าสินค้าที่ระบุตรงกับแคตตาล็อกของตนหรือไม่ ก่อนส่งเอกสารหรือยื่นอุทธรณ์ และไม่ควรส่งเอกสารโดยไม่ตรวจสอบสำหรับสินค้าที่ตนไม่ได้จำหน่าย"
+      }
+     }
+    },
+    {
+     "date": "2026-12-08",
+     "source": "Seller Bites",
+     "tag": "政策",
+     "title": "亚马逊美国站自发货退货新规 12 月 18 日执行，只给退货地址不再合规",
+     "summary": "亚马逊美国站自发货（FBM）订单的退货规则将于 2026 年 12 月 18 日执行新规。买家发起退货后，卖家须在 7 个自然日内通过 Seller Central 的自发货退货管理流程上传真实的预付费退货面单，或全额退款，周末与节假日计入这 7 天。只提供退货地址的面单、通过买卖双方消息发送的面单都不再算合规。逾期未处理的，亚马逊可直接向买家发放免退货退款，并从卖家账户扣款。在美国站做自发货的卖家应在 12 月 18 日前把退货流程改到新规路径上，并安排好节假日期间的值守。",
+     "translations": {
+      "en": {
+       "title": "New Amazon US seller-fulfilled return rules take effect December 18; address-only labels no longer comply",
+       "summary": "New return rules for Amazon US seller-fulfilled (FBM) orders take effect on December 18, 2026. After a buyer requests a return, the seller must, within 7 calendar days, upload a genuine prepaid return label through the Manage seller-fulfilled returns workflow in Seller Central, or issue a full refund; weekends and holidays count toward the 7 days. Address-only labels and labels sent through Buyer-Seller Messaging no longer comply. If the deadline is missed, Amazon may issue a returnless refund to the buyer and deduct it from the seller's account. Sellers fulfilling their own orders on Amazon US should move their return process onto the new workflow before December 18 and arrange holiday coverage."
+      },
+      "id": {
+       "title": "Aturan retur pesanan FBM Amazon AS berlaku 18 Desember; label berisi alamat saja tidak lagi memenuhi syarat",
+       "summary": "Aturan retur baru untuk pesanan yang dikirim penjual (FBM) di Amazon AS berlaku mulai 18 Desember 2026. Setelah pembeli mengajukan retur, penjual harus, dalam 7 hari kalender, mengunggah label retur prabayar yang asli melalui alur Manage seller-fulfilled returns di Seller Central, atau memberikan pengembalian dana penuh; akhir pekan dan hari libur dihitung dalam 7 hari tersebut. Label yang hanya berisi alamat dan label yang dikirim lewat pesan pembeli-penjual tidak lagi memenuhi syarat. Jika tenggat terlewat, Amazon dapat memberikan pengembalian dana tanpa retur kepada pembeli dan memotongnya dari akun penjual. Penjual FBM di Amazon AS sebaiknya memindahkan proses retur ke alur baru sebelum 18 Desember dan menyiapkan petugas selama musim liburan."
+      },
+      "vi": {
+       "title": "Quy định trả hàng FBM mới của Amazon Mỹ có hiệu lực ngày 18 tháng 12; nhãn chỉ ghi địa chỉ không còn hợp lệ",
+       "summary": "Quy định trả hàng mới cho đơn tự giao (FBM) trên Amazon Mỹ có hiệu lực từ ngày 18 tháng 12 năm 2026. Sau khi người mua yêu cầu trả hàng, người bán phải trong vòng 7 ngày dương lịch tải lên nhãn trả hàng trả trước thật qua quy trình quản lý trả hàng tự giao trong Seller Central, hoặc hoàn tiền toàn bộ; cuối tuần và ngày lễ được tính trong 7 ngày này. Nhãn chỉ ghi địa chỉ và nhãn gửi qua tin nhắn mua-bán không còn hợp lệ. Nếu quá hạn, Amazon có thể hoàn tiền không cần trả hàng cho người mua và trừ vào tài khoản người bán. Người bán FBM trên Amazon Mỹ nên chuyển quy trình trả hàng sang quy trình mới trước ngày 18 tháng 12 và bố trí nhân sự trực dịp lễ."
+      },
+      "th": {
+       "title": "กฎการคืนสินค้า FBM ใหม่ของ Amazon สหรัฐฯ มีผล 18 ธันวาคม ฉลากที่มีเพียงที่อยู่ใช้ไม่ได้อีกต่อไป",
+       "summary": "กฎการคืนสินค้าใหม่สำหรับคำสั่งซื้อที่ผู้ขายจัดส่งเอง (FBM) บน Amazon สหรัฐฯ มีผลตั้งแต่วันที่ 18 ธันวาคม 2026 หลังจากผู้ซื้อขอคืนสินค้า ผู้ขายต้องภายใน 7 วันตามปฏิทิน อัปโหลดฉลากคืนสินค้าแบบชำระล่วงหน้าจริงผ่านขั้นตอนจัดการการคืนสินค้าใน Seller Central หรือคืนเงินเต็มจำนวน โดยวันหยุดสุดสัปดาห์และวันหยุดนักขัตฤกษ์นับรวมใน 7 วันนี้ ฉลากที่มีเพียงที่อยู่และฉลากที่ส่งผ่านข้อความผู้ซื้อ-ผู้ขายใช้ไม่ได้อีกต่อไป หากเลยกำหนด Amazon อาจคืนเงินให้ผู้ซื้อโดยไม่ต้องส่งสินค้าคืน และหักจากบัญชีผู้ขาย ผู้ขาย FBM บน Amazon สหรัฐฯ ควรย้ายขั้นตอนคืนสินค้าเข้าสู่ระบบใหม่ก่อนวันที่ 18 ธันวาคม และจัดเตรียมคนดูแลช่วงวันหยุด"
+      }
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "source": "Walmart Marketplace Learn",
+     "tag": "合规",
+     "title": "沃尔玛美国站提示加州孕期维生素新规，2027 年 1 月 1 日起不合规商品限制发往加州",
+     "summary": "沃尔玛美国站在 2026 年 12 月 10 日的 Release Notes 中提示，加州 Senate Bill 646 将于 2027 年 1 月 1 日生效。届时卖给加州顾客的孕期复合维生素须满足新的重金属检测、检测结果披露与标签要求，范围涵盖以支持怀孕、备孕或哺乳为卖点的维生素与矿物质补充剂。卖家须在 1 月 1 日前更新受影响商品及其包装与详情页信息，不合规商品将被限制发往加州。在沃尔玛美国站销售这类补充剂的卖家应尽快核对在售商品是否落入范围，并向供应商索取检测结果。",
+     "translations": {
+      "en": {
+       "title": "Walmart US flags California prenatal vitamin rules; non-compliant items restricted from California from January 1, 2027",
+       "summary": "In its December 10, 2026 Release Notes, Walmart US noted that California Senate Bill 646 takes effect on January 1, 2027. From that date, prenatal multivitamins sold to California customers must meet new heavy-metal testing, test-result disclosure and labeling requirements, covering vitamin and mineral supplements marketed to support pregnancy, preconception or breastfeeding. Sellers must update affected products, packaging and product pages before January 1; non-compliant items will be restricted from shipment to California. Sellers of such supplements on Walmart US should check whether their products fall in scope and obtain test results from suppliers promptly."
+      },
+      "id": {
+       "title": "Walmart AS ingatkan aturan vitamin prenatal California; produk tak patuh dibatasi ke California mulai 1 Januari 2027",
+       "summary": "Dalam Release Notes 10 Desember 2026, Walmart AS mencatat bahwa Senate Bill 646 California berlaku mulai 1 Januari 2027. Sejak tanggal itu, multivitamin prenatal yang dijual ke pelanggan California harus memenuhi persyaratan baru soal uji logam berat, pengungkapan hasil uji, dan pelabelan, mencakup suplemen vitamin dan mineral yang dipasarkan untuk mendukung kehamilan, prakonsepsi, atau menyusui. Penjual harus memperbarui produk, kemasan, dan halaman produk terkait sebelum 1 Januari; produk yang tidak patuh akan dibatasi pengirimannya ke California. Penjual suplemen semacam itu di Walmart AS sebaiknya segera memeriksa apakah produknya termasuk dan meminta hasil uji dari pemasok."
+      },
+      "vi": {
+       "title": "Walmart Mỹ lưu ý quy định vitamin thai kỳ của California; hàng không đạt bị hạn chế giao tới California từ 1 tháng 1 năm 2027",
+       "summary": "Trong Release Notes ngày 10 tháng 12 năm 2026, Walmart Mỹ ghi nhận Đạo luật Senate Bill 646 của California có hiệu lực từ ngày 1 tháng 1 năm 2027. Từ ngày đó, vitamin tổng hợp cho bà bầu bán cho khách hàng California phải đáp ứng yêu cầu mới về kiểm nghiệm kim loại nặng, công bố kết quả kiểm nghiệm và ghi nhãn, áp dụng cho các thực phẩm bổ sung vitamin và khoáng chất được quảng bá hỗ trợ mang thai, chuẩn bị mang thai hoặc cho con bú. Người bán phải cập nhật sản phẩm, bao bì và trang sản phẩm liên quan trước ngày 1 tháng 1; hàng không đạt sẽ bị hạn chế giao tới California. Người bán các sản phẩm bổ sung này trên Walmart Mỹ nên sớm kiểm tra phạm vi áp dụng và yêu cầu nhà cung cấp cung cấp kết quả kiểm nghiệm."
+      },
+      "th": {
+       "title": "Walmart สหรัฐฯ แจ้งกฎวิตามินสำหรับหญิงตั้งครรภ์ของแคลิฟอร์เนีย สินค้าที่ไม่ compliant จะถูกจำกัดการส่งไปแคลิฟอร์เนียตั้งแต่ 1 มกราคม 2027",
+       "summary": "ใน Release Notes วันที่ 10 ธันวาคม 2026 Walmart สหรัฐฯ ระบุว่า Senate Bill 646 ของรัฐแคลิฟอร์เนียจะมีผลตั้งแต่วันที่ 1 มกราคม 2027 ตั้งแต่วันนั้น วิตามินรวมสำหรับหญิงตั้งครรภ์ที่ขายให้ลูกค้าในแคลิฟอร์เนียต้องเป็นไปตามข้อกำหนดใหม่เรื่องการทดสอบโลหะหนัก การเปิดเผยผลทดสอบ และการติดฉลาก ครอบคลุมอาหารเสริมวิตามินและแร่ธาตุที่โฆษณาเพื่อสนับสนุนการตั้งครรภ์ การเตรียมตั้งครรภ์ หรือการให้นมบุตร ผู้ขายต้องอัปเดตสินค้า บรรจุภัณฑ์ และหน้ารายละเอียดสินค้าที่เกี่ยวข้องก่อนวันที่ 1 มกราคม สินค้าที่ไม่เป็นไปตามกฎจะถูกจำกัดการจัดส่งไปแคลิฟอร์เนีย ผู้ขายอาหารเสริมประเภทนี้บน Walmart สหรัฐฯ ควรตรวจสอบว่าสินค้าของตนอยู่ในขอบเขตหรือไม่ และขอผลทดสอบจากซัพพลายเออร์โดยเร็ว"
+      }
+     }
+    },
+    {
+     "date": "2026-12-03",
+     "source": "TikTok Shop 卖家大学",
+     "tag": "政策",
+     "title": "TikTok Shop 美国站直播拍卖规则更新，12 月 3 日起拍卖商品须先过审",
+     "summary": "TikTok Shop 美国站更新了直播拍卖（LIVE Auction）的要求与指南，新规已于 2026 年 12 月 3 日生效。生效后，拍卖商品须先通过审核才能发布，主图必须使用商品实物图，使用拍卖槌、平台 Logo 或占位图的主图不会通过；商品标题须明确指认所售商品。主图或标题不符合要求的拍卖商品将无法上架。在 TikTok Shop 美国站做直播拍卖的卖家应按新规逐条检查在架拍卖商品的主图与标题。",
+     "translations": {
+      "en": {
+       "title": "TikTok Shop US updates LIVE Auction rules; auction listings must pass review from December 3",
+       "summary": "TikTok Shop US has updated its LIVE Auction requirements and guidelines, effective December 3, 2026. Auction listings must now pass review before they can be published. The main image must show the actual product; main images using a gavel, a platform logo or a placeholder will not pass, and the title must clearly identify the item being sold. Auction listings whose main image or title does not comply cannot be published. Sellers running live auctions on TikTok Shop US should check the main images and titles of their auction listings against the new rules."
+      },
+      "id": {
+       "title": "TikTok Shop AS perbarui aturan LIVE Auction; listing lelang harus lolos peninjauan mulai 3 Desember",
+       "summary": "TikTok Shop AS telah memperbarui persyaratan dan panduan LIVE Auction, berlaku mulai 3 Desember 2026. Listing lelang kini harus lolos peninjauan sebelum dapat diterbitkan. Foto utama harus menampilkan produk sebenarnya; foto utama bergambar palu lelang, logo platform, atau gambar placeholder tidak akan lolos, dan judul harus menyebutkan dengan jelas barang yang dijual. Listing lelang yang foto utama atau judulnya tidak sesuai tidak dapat diterbitkan. Penjual yang menjalankan lelang langsung di TikTok Shop AS sebaiknya memeriksa foto utama dan judul listing lelang mereka sesuai aturan baru."
+      },
+      "vi": {
+       "title": "TikTok Shop Mỹ cập nhật quy tắc LIVE Auction; listing đấu giá phải qua xét duyệt từ ngày 3 tháng 12",
+       "summary": "TikTok Shop Mỹ đã cập nhật yêu cầu và hướng dẫn LIVE Auction, có hiệu lực từ ngày 3 tháng 12 năm 2026. Listing đấu giá nay phải qua xét duyệt trước khi đăng. Ảnh chính phải là ảnh sản phẩm thật; ảnh chính dùng hình búa đấu giá, logo nền tảng hoặc ảnh giữ chỗ sẽ không được duyệt, và tiêu đề phải nêu rõ mặt hàng được bán. Listing đấu giá có ảnh chính hoặc tiêu đề không đạt sẽ không đăng được. Người bán tổ chức đấu giá trực tiếp trên TikTok Shop Mỹ nên kiểm tra ảnh chính và tiêu đề của các listing đấu giá theo quy tắc mới."
+      },
+      "th": {
+       "title": "TikTok Shop สหรัฐฯ อัปเดตกฎ LIVE Auction สินค้าประมูลต้องผ่านการตรวจสอบตั้งแต่วันที่ 3 ธันวาคม",
+       "summary": "TikTok Shop สหรัฐฯ ได้อัปเดตข้อกำหนดและแนวทาง LIVE Auction โดยมีผลตั้งแต่วันที่ 3 ธันวาคม 2026 สินค้าประมูลต้องผ่านการตรวจสอบก่อนจึงจะเผยแพร่ได้ ภาพหลักต้องเป็นภาพสินค้าจริง ภาพหลักที่ใช้รูปค้อนประมูล โลโก้แพลตฟอร์ม หรือภาพสำรองจะไม่ผ่าน และชื่อสินค้าต้องระบุชัดเจนว่าขายอะไร สินค้าประมูลที่ภาพหลักหรือชื่อไม่เป็นไปตามกฎจะเผยแพร่ไม่ได้ ผู้ขายที่จัดประมูลสดบน TikTok Shop สหรัฐฯ ควรตรวจสอบภาพหลักและชื่อสินค้าประมูลของตนตามกฎใหม่"
+      }
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "source": "Marketplace Mastery",
+     "tag": "物流",
+     "title": "Amazon Shipping 美国站 2027 年 1 月 5 日上调包裹费率，平均涨幅约 6.1%",
+     "summary": "Amazon Shipping 是亚马逊面向美国卖家的包裹承运服务，与 FBA 费用是两套体系。该服务将于 2027 年 1 月 5 日上调美国站包裹费率，新费率卡显示平均基础运费涨幅约 6.1%，燃油与附加费另计。其中配送区域附加费（Delivery Area Surcharge）由每件 4.45 美元升至 4.70 美元，体积超过 3 立方英尺（5184 立方英寸）的包裹将被归入新的非标准费用路径。用 Amazon Shipping 发货的卖家应按自己的实际包裹结构测算 2027 年 1 月 5 日之后的单均成本变化，不要只按平均涨幅估算。",
+     "translations": {
+      "en": {
+       "title": "Amazon Shipping US raises parcel rates on January 5, 2027, by about 6.1% on average",
+       "summary": "Amazon Shipping is Amazon's parcel carrier service for US sellers and is separate from FBA fees. It will raise US parcel rates on January 5, 2027; the new rate card shows an average base-rate increase of about 6.1%, excluding fuel and other surcharges. The Delivery Area Surcharge rises from $4.45 to $4.70 per package, and boxes over 3 cubic feet (5,184 cubic inches) move into a new Non-Standard Fee path. Sellers shipping with Amazon Shipping should model the per-package cost change after January 5, 2027 using their own package mix rather than relying on the average increase."
+      },
+      "id": {
+       "title": "Amazon Shipping AS naikkan tarif paket pada 5 Januari 2027, rata-rata sekitar 6,1%",
+       "summary": "Amazon Shipping adalah layanan kurir paket Amazon untuk penjual AS dan terpisah dari biaya FBA. Layanan ini akan menaikkan tarif paket AS pada 5 Januari 2027; kartu tarif baru menunjukkan kenaikan tarif dasar rata-rata sekitar 6,1%, di luar bahan bakar dan biaya tambahan lain. Delivery Area Surcharge naik dari $4,45 menjadi $4,70 per paket, dan kotak di atas 3 kaki kubik (5.184 inci kubik) masuk ke jalur Non-Standard Fee baru. Penjual yang mengirim dengan Amazon Shipping sebaiknya menghitung perubahan biaya per paket setelah 5 Januari 2027 berdasarkan komposisi paket mereka sendiri, bukan hanya dari rata-rata kenaikan."
+      },
+      "vi": {
+       "title": "Amazon Shipping Mỹ tăng giá cước bưu kiện ngày 5 tháng 1 năm 2027, trung bình khoảng 6,1%",
+       "summary": "Amazon Shipping là dịch vụ vận chuyển bưu kiện của Amazon cho người bán Mỹ, tách biệt với phí FBA. Dịch vụ này sẽ tăng cước bưu kiện tại Mỹ vào ngày 5 tháng 1 năm 2027; bảng giá mới cho thấy mức tăng cước cơ bản trung bình khoảng 6,1%, chưa gồm nhiên liệu và phụ phí khác. Phụ phí khu vực giao hàng (Delivery Area Surcharge) tăng từ 4,45 lên 4,70 đô la mỗi kiện, và thùng trên 3 foot khối (5.184 inch khối) chuyển sang مسیر phí Non-Standard mới. Người bán dùng Amazon Shipping nên tính thay đổi chi phí mỗi kiện sau ngày 5 tháng 1 năm 2027 theo cơ cấu kiện hàng thực tế của mình, thay vì chỉ dựa vào mức tăng trung bình."
+      },
+      "th": {
+       "title": "Amazon Shipping สหรัฐฯ ขึ้นค่าขนส่งพัสดุวันที่ 5 มกราคม 2027 เฉลี่ยประมาณ 6.1%",
+       "summary": "Amazon Shipping เป็นบริการขนส่งพัสดุของ Amazon สำหรับผู้ขายในสหรัฐฯ และแยกจากค่าธรรมเนียม FBA บริการนี้จะขึ้นอัตราค่าขนส่งพัสดุในสหรัฐฯ ในวันที่ 5 มกราคม 2027 โดยตารางอัตราใหม่แสดงการเพิ่มขึ้นของอัตราพื้นฐานเฉลี่ยประมาณ 6.1% ไม่รวมเชื้อเพลิงและค่าธรรมเนียมเพิ่มเติมอื่น ค่าธรรมเนียมพื้นที่จัดส่ง (Delivery Area Surcharge) เพิ่มจาก 4.45 เป็น 4.70 ดอลลาร์ต่อพัสดุ และกล่องที่มีปริมาตรเกิน 3 ลูกบาศก์ฟุต (5,184 ลูกบาศก์นิ้ว) จะย้ายเข้าสู่เส้นทางค่าธรรมเนียม Non-Standard ใหม่ ผู้ขายที่ใช้ Amazon Shipping ควรคำนวณการเปลี่ยนแปลงต้นทุนต่อพัสดุหลังวันที่ 5 มกราคม 2027 จากโครงสร้างพัสดุจริงของตน แทนที่จะอาศัยค่าเฉลี่ยเพียงอย่างเดียว"
+      }
+     }
+    },
+    {
+     "date": "2026-12-09",
+     "source": "Seller Bites",
+     "tag": "合规",
+     "title": "诈骗者用 AI 生成假损坏照片骗退款，亚马逊等平台卖家与独立站品牌已中招",
+     "summary": "近期在亚马逊等电商平台和独立站销售的多个品牌发现，诈骗者开始用 AI 工具生成假的商品损坏照片、伪造的物流凭证，甚至编造的报警记录，向商家索要退款。这类假照片比过去的粗糙合成图逼真，品牌往往在退款打出后才发现问题，已有家居与箱包类品牌在过去几个月内多次中招。反欺诈服务商的数据显示，这类案件已从偶发变成日常发生。在亚马逊等平台和独立站销售的卖家处理高金额退款时，应核对买家提供的照片与订单实物细节，必要时要求买家退回商品再退款，不要只凭照片快速放款。",
+     "translations": {
+      "en": {
+       "title": "Fraudsters use AI-generated fake damage photos to extract refunds from Amazon and other marketplace sellers and DTC brands",
+       "summary": "Several brands selling on Amazon and other marketplaces and through their own stores have recently found fraudsters using AI tools to generate fake product-damage photos, forged shipping receipts and even invented police reports to demand refunds. These fake photos look far more convincing than older crude composites, and brands often discover the fraud only after the refund has been paid; home and bag brands have been hit repeatedly in recent months. Data from fraud-prevention providers shows such cases have gone from occasional to daily. Sellers on Amazon and other marketplaces and DTC stores handling high-value refunds should check buyer-supplied photos against the actual order details and, where needed, require the item to be returned before refunding rather than paying out on photos alone."
+      },
+      "id": {
+       "title": "Penipu pakai foto kerusakan palsu buatan AI untuk memeras refund dari penjual Amazon dan marketplace lain serta merek DTC",
+       "summary": "Beberapa merek e-commerce baru-baru ini menemukan penipu menggunakan alat AI untuk membuat foto kerusakan produk palsu, tanda terima pengiriman palsu, bahkan laporan polisi karangan untuk menuntut pengembalian dana. Foto palsu ini jauh lebih meyakinkan daripada hasil edit kasar dulu, dan merek sering baru sadar setelah dana terlanjur dikembalikan; merek perlengkapan rumah dan tas telah kena berulang kali dalam beberapa bulan terakhir. Data penyedia pencegahan penipuan menunjukkan kasus semacam ini berubah dari sesekali menjadi harian. Saat menangani refund bernilai besar, penjual sebaiknya memeriksa foto dari pembeli terhadap detail pesanan sebenarnya dan, bila perlu, mewajibkan barang dikembalikan sebelum refund, bukan membayar hanya berdasarkan foto."
+      },
+      "vi": {
+       "title": "Kẻ gian dùng ảnh hư hỏng giả do AI tạo để lừa hoàn tiền từ người bán Amazon, các sàn khác và thương hiệu DTC",
+       "summary": "Nhiều thương hiệu thương mại điện tử gần đây phát hiện kẻ gian dùng công cụ AI tạo ảnh hư hỏng sản phẩm giả, biên lai vận chuyển giả, thậm chí biên bản báo cảnh sát bịa đặt để đòi hoàn tiền. Các ảnh giả này trông thật hơn nhiều so với ảnh ghép thô trước đây, và thương hiệu thường chỉ phát hiện sau khi đã hoàn tiền; các thương hiệu đồ gia dụng và túi xách đã bị trúng nhiều lần trong vài tháng qua. Dữ liệu từ các nhà cung cấp chống gian lận cho thấy loại vụ việc này đã từ thỉnh thoảng trở thành hằng ngày. Khi xử lý hoàn tiền giá trị lớn, người bán nên đối chiếu ảnh người mua cung cấp với chi tiết đơn hàng thực tế và, khi cần, yêu cầu trả lại hàng trước khi hoàn tiền, thay vì chỉ dựa vào ảnh."
+      },
+      "th": {
+       "title": "มิจฉาชีพใช้ภาพความเสียหายปลอมที่สร้างด้วย AI หลอกขอเงินคืนจากผู้ขาย Amazon และมาร์เก็ตเพลสอื่น รวมถึงแบรนด์ DTC",
+       "summary": "แบรนด์อีคอมเมิร์ซหลายรายเพิ่งพบว่ามิจฉาชีพเริ่มใช้เครื่องมือ AI สร้างภาพสินค้าเสียหายปลอม ใบเสร็จขนส่งปลอม และแม้แต่บันทึกแจ้งความที่แต่งขึ้น เพื่อเรียกร้องเงินคืน ภาพปลอมเหล่านี้ดูสมจริงกว่าภาพตัดต่อหยาบ ๆ ในอดีตมาก และแบรนด์มักรู้ตัวหลังจ่ายเงินคืนไปแล้ว แบรนด์สินค้าบ้านและกระเป๋าโดนซ้ำหลายครั้งในช่วงไม่กี่เดือนที่ผ่านมา ข้อมูลจากผู้ให้บริการป้องกันการฉ้อโกงชี้ว่ากรณีลักษณะนี้เปลี่ยนจากนาน ๆ ครั้งเป็นเกิดขึ้นทุกวัน เมื่อจัดการคืนเงินมูลค่าสูง ผู้ขายควรตรวจสอบภาพที่ผู้ซื้อส่งเทียบกับรายละเอียดคำสั่งซื้อจริง และหากจำเป็นให้ผู้ซื้อส่งสินค้าคืนก่อนคืนเงิน แทนที่จะจ่ายตามภาพเพียงอย่างเดียว"
+      }
+     }
+    },
+    {
+     "date": "2026-12-09",
+     "source": "TikTok Newsroom",
+     "tag": "平台动态",
+     "title": "TikTok Shop 宣布 2027 年上半年上线加拿大站",
+     "summary": "TikTok 于 2026 年 12 月 9 日宣布，TikTok Shop 将于 2027 年上半年在加拿大上线。加拿大站将提供可购物短视频、直播购物与 Shop 页签，加拿大创作者可通过联盟计划带货赚佣金。TikTok 称加拿大有超过 1600 万用户，约 61.3 万家中小企业已在使用 TikTok 经营。已在美国站等站点运营的跨境卖家可提前准备加拿大站的商品与达人合作安排，具体入驻规则与时间表尚未公布。",
+     "translations": {
+      "en": {
+       "title": "TikTok Shop announces Canada launch in the first half of 2027",
+       "summary": "TikTok announced on December 9, 2026 that TikTok Shop will launch in Canada in the first half of 2027. The Canadian store will offer shoppable videos, LIVE shopping and a Shop tab, and Canadian creators will be able to earn commissions through the affiliate program. TikTok says Canada has more than 16 million users and about 613,000 small and medium-sized businesses already using TikTok. Cross-border sellers already operating in markets such as the US can prepare products and creator partnerships for Canada ahead of time; detailed onboarding rules and a timetable have not yet been published."
+      },
+      "id": {
+       "title": "TikTok Shop umumkan peluncuran di Kanada pada paruh pertama 2027",
+       "summary": "TikTok mengumumkan pada 9 Desember 2026 bahwa TikTok Shop akan diluncurkan di Kanada pada paruh pertama 2027. Toko Kanada akan menyediakan video belanja, LIVE shopping, dan tab Shop, dan kreator Kanada dapat memperoleh komisi melalui program afiliasi. TikTok menyebut Kanada memiliki lebih dari 16 juta pengguna dan sekitar 613.000 usaha kecil dan menengah yang sudah memakai TikTok. Penjual lintas batas yang sudah beroperasi di pasar seperti AS dapat menyiapkan produk dan kerja sama kreator untuk Kanada lebih awal; aturan pendaftaran dan jadwal rinci belum diumumkan."
+      },
+      "vi": {
+       "title": "TikTok Shop công bố ra mắt tại Canada vào nửa đầu năm 2027",
+       "summary": "TikTok công bố ngày 9 tháng 12 năm 2026 rằng TikTok Shop sẽ ra mắt tại Canada vào nửa đầu năm 2027. Gian hàng Canada sẽ có video mua sắm, LIVE shopping và tab Shop, và nhà sáng tạo Canada có thể kiếm hoa hồng qua chương trình liên kết. TikTok cho biết Canada có hơn 16 triệu người dùng và khoảng 613.000 doanh nghiệp vừa và nhỏ đã dùng TikTok. Người bán xuyên biên giới đang hoạt động tại các thị trường như Mỹ có thể chuẩn bị sản phẩm và hợp tác nhà sáng tạo cho Canada từ sớm; quy tắc đăng ký và lịch trình chi tiết chưa được công bố."
+      },
+      "th": {
+       "title": "TikTok Shop ประกาศเปิดตัวในแคนาดาช่วงครึ่งแรกของปี 2027",
+       "summary": "TikTok ประกาศเมื่อวันที่ 9 ธันวาคม 2026 ว่า TikTok Shop จะเปิดตัวในแคนาดาช่วงครึ่งแรกของปี 2027 ร้านแคนาดาจะมีวิดีโอช้อปปิ้ง LIVE shopping และแท็บ Shop และครีเอเตอร์ชาวแคนาดาจะสามารถรับค่าคอมมิชชันผ่านโปรแกรมพันธมิตร TikTok ระบุว่าแคนาดามีผู้ใช้มากกว่า 16 ล้านคน และธุรกิจขนาดกลางและเล็กประมาณ 613,000 รายใช้ TikTok อยู่แล้ว ผู้ขายข้ามพรมแดนที่ดำเนินงานในตลาดอย่างสหรัฐฯ สามารถเตรียมสินค้าและความร่วมมือกับครีเอเตอร์สำหรับแคนาดาล่วงหน้าได้ ส่วนกฎการเข้าร่วมและกำหนดการโดยละเอียดยังไม่ประกาศ"
+      }
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "source": "Amazon 官方新闻",
+     "tag": "平台动态",
+     "title": "亚马逊宣布 2027 年推出葡萄牙站 Amazon.pt，卖家即日起可备货准备",
+     "summary": "亚马逊于 2026 年 12 月 10 日宣布，将于 2027 年推出葡萄牙独立站点 Amazon.pt。即日起，葡萄牙本土与海外企业可开始为新站点做准备；已在亚马逊西班牙站销售的卖家可从现有账户着手准备商品，新卖家也可注册。葡萄牙顾客此前主要在西班牙、法国、德国与意大利站购物，西班牙站自 2021 年起提供葡萄牙语购物体验。在欧洲多站点运营的卖家可提前评估葡萄牙站的选品与定价，正式上线时间尚未公布。",
+     "translations": {
+      "en": {
+       "title": "Amazon announces Amazon.pt launch in 2027; sellers can start preparing now",
+       "summary": "Amazon announced on December 10, 2026 that it will launch a dedicated Portuguese store, Amazon.pt, in 2027. Starting now, businesses in Portugal and abroad can get ready for the new store; sellers already selling on Amazon.es can start preparing their products from their existing account, and new sellers can register. Portuguese customers have mainly shopped on the Spanish, French, German and Italian stores, and Amazon.es has offered a Portuguese-language shopping experience since 2021. Sellers operating across European stores can assess assortment and pricing for Portugal ahead of time; the exact launch date has not been announced."
+      },
+      "id": {
+       "title": "Amazon umumkan peluncuran Amazon.pt pada 2027; penjual bisa mulai bersiap sekarang",
+       "summary": "Amazon mengumumkan pada 10 Desember 2026 bahwa mereka akan meluncurkan toko khusus Portugal, Amazon.pt, pada 2027. Mulai sekarang, bisnis di Portugal dan luar negeri dapat bersiap untuk toko baru ini; penjual yang sudah berjualan di Amazon.es dapat mulai menyiapkan produk dari akun yang ada, dan penjual baru dapat mendaftar. Pelanggan Portugal selama ini terutama berbelanja di toko Spanyol, Prancis, Jerman, dan Italia, dan Amazon.es telah menawarkan pengalaman belanja berbahasa Portugal sejak 2021. Penjual yang beroperasi di banyak toko Eropa dapat menilai pilihan produk dan harga untuk Portugal lebih awal; tanggal peluncuran pasti belum diumumkan."
+      },
+      "vi": {
+       "title": "Amazon công bố ra mắt Amazon.pt vào năm 2027; người bán có thể bắt đầu chuẩn bị ngay",
+       "summary": "Amazon công bố ngày 10 tháng 12 năm 2026 rằng sẽ ra mắt gian hàng Bồ Đào Nha riêng, Amazon.pt, vào năm 2027. Từ bây giờ, doanh nghiệp tại Bồ Đào Nha và nước ngoài có thể chuẩn bị cho gian hàng mới; người bán đang bán trên Amazon.es có thể bắt đầu chuẩn bị sản phẩm từ tài khoản hiện có, và người bán mới có thể đăng ký. Khách hàng Bồ Đào Nha trước nay chủ yếu mua trên các gian hàng Tây Ban Nha, Pháp, Đức và Ý, và Amazon.es đã cung cấp trải nghiệm mua sắm tiếng Bồ Đào Nha từ năm 2021. Người bán hoạt động trên nhiều gian hàng châu Âu có thể đánh giá lựa chọn sản phẩm và giá cho Bồ Đào Nha từ sớm; ngày ra mắt chính thức chưa được công bố."
+      },
+      "th": {
+       "title": "Amazon ประกาศเปิดตัว Amazon.pt ในปี 2027 ผู้ขายเริ่มเตรียมตัวได้ตั้งแต่วันนี้",
+       "summary": "Amazon ประกาศเมื่อวันที่ 10 ธันวาคม 2026 ว่าจะเปิดตัวร้านโปรตุเกสโดยเฉพาะ Amazon.pt ในปี 2027 ตั้งแต่วันนี้ ธุรกิจในโปรตุเกสและต่างประเทศสามารถเตรียมพร้อมสำหรับร้านใหม่ได้ ผู้ขายที่ขายอยู่บน Amazon.es สามารถเริ่มเตรียมสินค้าจากบัญชีเดิม และผู้ขายใหม่สามารถลงทะเบียนได้ ลูกค้าชาวโปรตุเกสที่ผ่านมาช้อปบนร้านสเปนเป็นหลัก ฝรั่งเศส เยอรมนี และอิตาลี และ Amazon.es ให้ประสบการณ์ช้อปปิ้งภาษาโปรตุเกสมาตั้งแต่ปี 2021 ผู้ขายที่ดำเนินงานหลายร้านในยุโรปสามารถประเมินการเลือกสินค้าและราคาสำหรับโปรตุเกสล่วงหน้าได้ ส่วนวันเปิดตัวอย่างเป็นทางการยังไม่ประกาศ"
+      }
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "source": "USTR",
+     "tag": "关税",
+     "title": "美国贸易代表办公室认定墨西哥制造业产能政策可诉，下一步将提出 301 条款应对措施",
+     "summary": "美国贸易代表办公室（USTR）于 2026 年 12 月 11 日公布 301 条款调查认定：墨西哥与制造业结构性过剩产能相关的政策与做法不合理，并负担或限制美国商业，构成可诉情形。USTR 同时发布了调查报告，并表示将在后续提出应对措施，本次认定未设定新税率与生效日期。经墨西哥生产或转口进入美国的商品后续可能面临新的贸易措施，相关卖家与进口商应跟踪 USTR 后续公布的措施方案与征求意见安排。",
+     "translations": {
+      "en": {
+       "title": "USTR finds Mexico's manufacturing capacity policies actionable under Section 301; responsive action to follow",
+       "summary": "The Office of the United States Trade Representative (USTR) announced on December 11, 2026 its determination in a Section 301 investigation: Mexico's acts, policies and practices relating to structural excess capacity in manufacturing are unreasonable and burden or restrict US commerce, and are thus actionable. USTR released its investigation report at the same time and said it will propose responsive action at a future date; the determination sets no new tariff rates or effective dates. Goods produced in or routed through Mexico into the US could face new trade measures later, and affected sellers and importers should follow USTR's forthcoming proposals and comment procedures."
+      },
+      "id": {
+       "title": "USTR nyatakan kebijakan kapasitas manufaktur Meksiko dapat ditindaklanjuti under Section 301; langkah lanjutan akan diusulkan",
+       "summary": "Kantor Perwakilan Dagang AS (USTR) mengumumkan pada 11 Desember 2026 hasil penyelidikannya under Section 301: tindakan, kebijakan, dan praktik Meksiko terkait kelebihan kapasitas struktural di manufaktur dinilai tidak wajar serta membebani atau membatasi perdagangan AS, sehingga dapat ditindaklanjuti. USTR merilis laporan penyelidikan pada saat yang sama dan menyatakan akan mengusulkan langkah tanggapan di kemudian hari; keputusan ini tidak menetapkan tarif baru atau tanggal berlaku. Barang yang diproduksi di atau dialihkan lewat Meksiko ke AS dapat menghadapi langkah perdagangan baru di kemudian hari, dan penjual serta importir terkait sebaiknya mengikuti usulan dan prosedur komentar USTR berikutnya."
+      },
+      "vi": {
+       "title": "USTR kết luận chính sách năng lực sản xuất của Mexico có thể bị hành động theo Section 301; biện pháp đáp trả sẽ được đề xuất sau",
+       "summary": "Văn phòng Đại diện Thương mại Mỹ (USTR) công bố ngày 11 tháng 12 năm 2026 kết luận điều tra theo Section 301: các hành động, chính sách và thực tiễn của Mexico liên quan đến dư thừa năng lực cấu trúc trong sản xuất là không hợp lý và gây gánh nặng hoặc hạn chế thương mại Mỹ, do đó có thể bị hành động. USTR đồng thời công bố báo cáo điều tra và cho biết sẽ đề xuất biện pháp đáp trả vào thời gian tới; kết luận này không đặt mức thuế mới hay ngày hiệu lực. Hàng hóa sản xuất tại hoặc chuyển qua Mexico vào Mỹ có thể đối mặt biện pháp thương mại mới sau này, và người bán cùng nhà nhập khẩu liên quan nên theo dõi các đề xuất và thủ tục lấy ý kiến sắp tới của USTR."
+      },
+      "th": {
+       "title": "USTR วินิจฉัยว่านโยบายกำลังการผลิตภาคการผลิตของเม็กซิโกสามารถดำเนินการได้ภายใต้ Section 301 และจะเสนอมาตรการตอบโต้ต่อไป",
+       "summary": "สำนักงานผู้แทนการค้าสหรัฐฯ (USTR) ประกาศเมื่อวันที่ 11 ธันวาคม 2026 ผลการสอบสวนภายใต้ Section 301 ว่า การกระทำ นโยบาย และแนวปฏิบัติของเม็กซิโกที่เกี่ยวกับกำลังการผลิตส่วนเกินเชิงโครงสร้างในภาคการผลิตนั้นไม่สมเหตุสมผล และเป็นภาระหรือจำกัดการค้าของสหรัฐฯ จึงสามารถดำเนินการได้ USTR เผยแพร่รายงานการสอบสวนพร้อมกัน และระบุว่าจะเสนอมาตรการตอบโต้ในภายหลัง การวินิจฉัยครั้งนี้ไม่ได้กำหนดอัตราภาษีใหม่หรือวันมีผล สินค้าที่ผลิตในหรือส่งผ่านเม็กซิโกเข้าสหรัฐฯ อาจเผชิญมาตรการการค้าใหม่ในภายหลัง ผู้ขายและผู้นำเข้าที่เกี่ยวข้องควรติดตามข้อเสนอและขั้นตอนรับฟังความคิดเห็นของ USTR ต่อไป"
+      }
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "source": "Shopee 台湾站卖家帮助中心",
+     "tag": "费用",
+     "title": "Shopee 台湾站 12 月 11 日起调整成交手续费与促销档期费率",
+     "summary": "Shopee 台湾站自 2026 年 12 月 11 日起调整多项费率与服务政策。成交手续费改为按品类分别计算，部分品类费率下调；促销档期费率同步调整，无豁免资格的卖家在促销档期适用的附加费率上调。预购订单服务费方面，备货天数 2 天的较长备货商品费率降为 2%，备货 3 天以上维持 3%。免运及进阶卖家项目的服务费与约定条款同日起调整，平台同时取消较长备货商品的数量与比例刊登限制。在 Shopee 台湾站经营的卖家应按新费率表重新测算各品类的单均成本。",
+     "translations": {
+      "en": {
+       "title": "Shopee Taiwan adjusts transaction fees and campaign-period rates from December 11",
+       "summary": "Shopee Taiwan adjusted several fees and service policies from December 11, 2026. Transaction fees are now calculated by category, with rates lowered for some categories; campaign-period rates were adjusted at the same time, with higher surcharges during campaign periods for sellers without an exemption. For pre-order service fees, longer-lead-time items with a 2-day lead time drop to 2%, while items with a lead time of 3 days or more stay at 3%. Fees and terms for the free-shipping and advanced seller programs were also adjusted from the same date, and the platform removed the quantity and ratio listing limits on longer-lead-time items. Sellers on Shopee Taiwan should recalculate per-order costs by category under the new rate tables."
+      },
+      "id": {
+       "title": "Shopee Taiwan sesuaikan biaya transaksi dan tarif periode kampanye mulai 11 Desember",
+       "summary": "Shopee Taiwan menyesuaikan sejumlah biaya dan kebijakan layanan mulai 11 Desember 2026. Biaya transaksi kini dihitung per kategori, dengan tarif turun untuk sebagian kategori; tarif periode kampanye juga disesuaikan, dengan biaya tambahan selama kampanye yang lebih tinggi bagi penjual tanpa pengecualian. Untuk biaya layanan pre-order, barang dengan waktu persiapan 2 hari turun menjadi 2%, sedangkan 3 hari atau lebih tetap 3%. Biaya dan ketentuan program gratis ongkir dan penjual lanjutan juga disesuaikan sejak tanggal yang sama, dan platform menghapus batas jumlah serta rasio penayangan barang dengan waktu persiapan lebih lama. Penjual di Shopee Taiwan sebaiknya menghitung ulang biaya per pesanan per kategori berdasarkan tabel tarif baru."
+      },
+      "vi": {
+       "title": "Shopee Đài Loan điều chỉnh phí giao dịch và phí giai đoạn khuyến mãi từ ngày 11 tháng 12",
+       "summary": "Shopee Đài Loan điều chỉnh nhiều loại phí và chính sách dịch vụ từ ngày 11 tháng 12 năm 2026. Phí giao dịch nay tính theo ngành hàng, một số ngành hàng được giảm; phí giai đoạn khuyến mãi cũng được điều chỉnh, với phụ phí trong giai đoạn khuyến mãi cao hơn cho người bán không có miễn trừ. Về phí dịch vụ đơn đặt trước, hàng cần chuẩn bị 2 ngày giảm xuống 2%, từ 3 ngày trở lên giữ 3%. Phí và điều khoản của chương trình miễn phí vận chuyển và người bán nâng cao cũng được điều chỉnh từ cùng ngày, và nền tảng bỏ giới hạn số lượng cùng tỷ lệ đăng bán đối với hàng cần thời gian chuẩn bị dài. Người bán trên Shopee Đài Loan nên tính lại chi phí mỗi đơn theo ngành hàng dựa trên bảng phí mới."
+      },
+      "th": {
+       "title": "Shopee ไต้หวันปรับค่าธรรมเนียมการทำธุรกรรมและอัตราในช่วงแคมเปญตั้งแต่วันที่ 11 ธันวาคม",
+       "summary": "Shopee ไต้หวันปรับค่าธรรมเนียมและนโยบายบริการหลายรายการตั้งแต่วันที่ 11 ธันวาคม 2026 ค่าธรรมเนียมการทำธุรกรรมคำนวณตามหมวดหมู่แล้ว โดยมีอัตราลดลงในบางหมวดหมู่ อัตราในช่วงแคมเปญก็ถูกปรับเช่นกัน โดยผู้ขายที่ไม่มีสิทธิ์ยกเว้นจะต้องจ่ายค่าธรรมเนียมเพิ่มเติมในช่วงแคมเปญสูงขึ้น สำหรับค่าบริการคำสั่งซื้อล่วงหน้า สินค้าที่ใช้เวลาเตรียม 2 วันลดลงเหลือ 2% ส่วน 3 วันขึ้นไปยังคง 3% ค่าธรรมเนียมและเงื่อนไขของโปรแกรมจัดส่งฟรีและผู้ขายขั้นสูงก็ปรับตั้งแต่วันเดียวกัน และแพลตฟอร์มยกเลิกข้อจำกัดจำนวนและสัดส่วนการลงขายสินค้าที่ใช้เวลาเตรียมนาน ผู้ขายบน Shopee ไต้หวันควรคำนวณต้นทุนต่อคำสั่งซื้อตามหมวดหมู่ใหม่จากตารางอัตราใหม่"
+      }
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "source": "速卖通公告（经行业媒体核对）",
+     "tag": "物流",
+     "title": "速卖通俄罗斯路向 12 月 18 日起只走平台 4PL，卖家自选线下物流停用",
+     "summary": "速卖通于 2026 年 12 月 11 日发布公告：受俄罗斯联邦法律修订影响，所有入境包裹须以收件人护照信息申报，增值税与关税缴纳情况须与海关登记册核对。自莫斯科时间 2026 年 12 月 18 日起，发往俄罗斯的订单只能使用平台 4PL 物流渠道发货，卖家自选货代与线下 3PL 渠道全面停用。订单生成后把平台物流改为线下发货的，相应货款不予结算；多单合并后的货值不得超过 200 欧元，违规将被追缴进口关税与增值税。平台目前提供菜鸟超级经济、无忧物流标准、优选仓等 9 条主要 4PL 线路。向俄罗斯发货的速卖通卖家须在 12 月 18 日前完成渠道切换与合单规则核对。",
+     "translations": {
+      "en": {
+       "title": "AliExpress Russia-bound orders move to platform 4PL only from December 18; seller-chosen offline logistics ends",
+       "summary": "AliExpress announced on December 11, 2026 that, due to amendments to Russian federal law, all inbound parcels must be declared with the recipient's passport information, and VAT and duty payments must be reconciled with the customs register. From December 18, 2026, Moscow time, orders shipped to Russia can only use the platform's 4PL logistics channels; seller-chosen freight forwarders and offline 3PL channels will be discontinued entirely. Orders switched from platform logistics to offline shipping after creation will not be settled, and the combined value of merged orders must not exceed EUR 200, with violations subject to recovery of import duties and VAT. The platform currently offers nine main 4PL lines including Cainiao Super Economy, AliExpress Standard Shipping and Choice warehouses. AliExpress sellers shipping to Russia must complete the channel switch and check consolidation rules before December 18."
+      },
+      "id": {
+       "title": "Pesanan AliExpress ke Rusia hanya lewat 4PL platform mulai 18 Desember; logistik offline pilihan penjual berhenti",
+       "summary": "AliExpress mengumumkan pada 11 Desember 2026 bahwa, karena perubahan undang-undang federal Rusia, semua paket masuk harus dideklarasikan dengan informasi paspor penerima, dan pembayaran PPN serta bea harus direkonsiliasi dengan register bea cukai. Mulai 18 Desember 2026 waktu Moskow, pesanan ke Rusia hanya dapat dikirim lewat kanal logistik 4PL platform; forwarder pilihan penjual dan kanal 3PL offline akan dihentikan sepenuhnya. Pesanan yang dialihkan dari logistik platform ke pengiriman offline setelah dibuat tidak akan diselesaikan pembayarannya, dan nilai gabungan pesanan yang digabung tidak boleh melebihi EUR 200, dengan pelanggaran dikenai penagihan bea masuk dan PPN. Platform saat ini menyediakan sembilan jalur 4PL utama termasuk Cainiao Super Economy, AliExpress Standard Shipping, dan gudang Choice. Penjual AliExpress yang mengirim ke Rusia harus menyelesaikan peralihan kanal dan memeriksa aturan penggabungan sebelum 18 Desember."
+      },
+      "vi": {
+       "title": "Đơn AliExpress đi Nga chỉ dùng 4PL của nền tảng từ ngày 18 tháng 12; logistics ngoại tuyến do người bán chọn dừng hẳn",
+       "summary": "AliExpress thông báo ngày 11 tháng 12 năm 2026 rằng, do sửa đổi luật liên bang Nga, mọi bưu kiện nhập vào phải khai báo bằng thông tin hộ chiếu người nhận, và việc nộp VAT cùng thuế nhập khẩu phải đối chiếu với sổ đăng ký hải quan. Từ ngày 18 tháng 12 năm 2026 giờ Moscow, đơn hàng gửi tới Nga chỉ được dùng kênh logistics 4PL của nền tảng; đơn vị giao nhận do người bán chọn và kênh 3PL ngoại tuyến sẽ dừng hoàn toàn. Đơn đã tạo mà đổi từ logistics nền tảng sang gửi ngoại tuyến sẽ không được thanh toán, và tổng giá trị các đơn gộp không được vượt 200 euro, vi phạm sẽ bị truy thu thuế nhập khẩu và VAT. Nền tảng hiện cung cấp chín tuyến 4PL chính gồm Cainiao Super Economy, AliExpress Standard Shipping và kho Choice. Người bán AliExpress gửi hàng đi Nga phải hoàn tất chuyển kênh và kiểm tra quy tắc gộp đơn trước ngày 18 tháng 12."
+      },
+      "th": {
+       "title": "คำสั่งซื้อ AliExpress ไปรัสเซียใช้ได้เฉพาะ 4PL ของแพลตฟอร์มตั้งแต่วันที่ 18 ธันวาคม โลจิสติกส์ออฟไลน์ที่ผู้ขายเลือกเองยุติทั้งหมด",
+       "summary": "AliExpress ประกาศเมื่อวันที่ 11 ธันวาคม 2026 ว่า เนื่องจากการแก้ไขกฎหมายสหพันธรัฐรัสเซีย พัสดุขาเข้าทั้งหมดต้องสำแดงด้วยข้อมูลหนังสือเดินทางของผู้รับ และการชำระ VAT และอากรต้องตรวจสอบกับทะเบียนศุลกากร ตั้งแต่วันที่ 18 ธันวาคม 2026 เวลามอสโก คำสั่งซื้อที่ส่งไปรัสเซียใช้ได้เฉพาะช่องทางโลจิสติกส์ 4PL ของแพลตฟอร์มเท่านั้น ส่วนผู้ให้บริการขนส่งที่ผู้ขายเลือกเองและช่องทาง 3PL ออฟไลน์จะยุติทั้งหมด คำสั่งซื้อที่เปลี่ยนจากโลจิสติกส์แพลตฟอร์มเป็นการจัดส่งออฟไลน์หลังสร้างคำสั่งซื้อจะไม่ได้รับการชำระเงิน และมูลค่ารวมของคำสั่งซื้อที่รวมกันต้องไม่เกิน 200 ยูโร ผู้ฝ่าฝืนจะถูกเรียกเก็บอากรขาเข้าและ VAT ปัจจุบันแพลตฟอร์มมีเส้นทาง 4PL หลัก 9 เส้นทาง รวมถึง Cainiao Super Economy, AliExpress Standard Shipping และคลัง Choice ผู้ขาย AliExpress ที่ส่งไปรัสเซียต้องสลับช่องทางและตรวจสอบกฎการรวมคำสั่งซื้อให้เสร็จก่อนวันที่ 18 ธันวาคม"
+      }
+     }
+    }
+   ],
+   "briefs": [
+    {
+     "date": "2026-12-10",
+     "summary": "沃尔玛美国站 WFS 仓配本周出现入仓签收延迟：多名卖家反映货物已送达数周仍未完成签收上架，个别 10 月发出的货至今不可售，11 月到仓的货可能赶不上假日季销售。在沃尔玛美国站用 WFS 的卖家应提前核对在途库存的可售时间，旺季补货预留更长的入仓周期。",
+     "translations": {
+      "en": {
+       "title": "",
+       "summary": "Walmart Fulfillment Services (WFS) in the US saw check-in delays this week: several sellers report shipments delivered weeks ago still not checked in or available for sale, with some October shipments still unavailable and November arrivals at risk of missing the holiday season. Sellers using WFS on Walmart US should check the sellable timing of in-transit inventory and allow longer check-in lead times for peak-season replenishment."
+      },
+      "id": {
+       "title": "",
+       "summary": "Walmart Fulfillment Services (WFS) di AS mengalami keterlambatan penerimaan minggu ini: beberapa penjual melaporkan kiriman yang tiba berminggu-minggu lalu belum diterima atau dapat dijual, sebagian kiriman Oktober masih belum tersedia dan kiriman November berisiko melewatkan musim liburan. Penjual yang memakai WFS di Walmart AS sebaiknya memeriksa waktu ketersediaan stok dalam perjalanan dan memberi waktu penerimaan lebih panjang untuk pengisian stok musim puncak."
+      },
+      "vi": {
+       "title": "",
+       "summary": "Walmart Fulfillment Services (WFS) tại Mỹ tuần này chậm nhập kho: nhiều người bán cho biết hàng đã giao vài tuần vẫn chưa được nhập kho hoặc mở bán, một số lô tháng 10 vẫn chưa bán được và hàng tháng 11 có nguy cơ lỡ mùa lễ. Người bán dùng WFS trên Walmart Mỹ nên kiểm tra thời điểm mở bán của hàng đang vận chuyển và chừa thời gian nhập kho dài hơn khi bổ sung hàng mùa cao điểm."
+      },
+      "th": {
+       "title": "",
+       "summary": "Walmart Fulfillment Services (WFS) ในสหรัฐฯ สัปดาห์นี้เกิดความล่าช้าในการรับเข้าสินค้า ผู้ขายหลายรายรายงานว่าสินค้าที่ส่งถึงหลายสัปดาห์แล้วยังไม่ถูกรับเข้าหรือเปิดขาย สินค้าบางล็อตตั้งแต่เดือนตุลาคมยังขายไม่ได้ และสินค้าที่มาถึงเดือนพฤศจิกายนอาจไม่ทันช่วงเทศกาล ผู้ขายที่ใช้ WFS บน Walmart สหรัฐฯ ควรตรวจสอบเวลาที่สต็อกระหว่างทางจะขายได้ และเผื่อเวลารับเข้านานขึ้นสำหรับการเติมสต็อกช่วงพีค"
+      }
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "summary": "亚马逊美国站本周接连出现系统问题：12 月 9 日起多名卖家反映 Buy Shipping 中 USPS Ground Advantage 选项不显示或承运商选项因系统预估送达过晚而被隐藏，部分卖家被迫改用第三方平台购买面单；同期 Seller Central 的订单量与销售额数据出现延迟更新。用亚马逊美国站自发货的卖家遇到面单选项异常时，可先改走其他购单渠道保证时效，并留意数据延迟期间的报表口径。",
+     "translations": {
+      "en": {
+       "title": "",
+       "summary": "Amazon US had a run of system problems this week: from December 9, several sellers reported USPS Ground Advantage missing in Buy Shipping, or carrier options hidden because the system expected late arrival, forcing some sellers to buy labels through third-party platforms; at the same time, order counts and sales figures in Seller Central updated with delays. Sellers fulfilling orders themselves on Amazon US who hit label-option problems can switch to other label channels to protect delivery times, and should note report figures during the delay period."
+      },
+      "id": {
+       "title": "",
+       "summary": "Amazon AS mengalami serangkaian masalah sistem minggu ini: sejak 9 Desember, beberapa penjual melaporkan USPS Ground Advantage tidak muncul di Buy Shipping, atau opsi kurir disembunyikan karena sistem memperkirakan keterlambatan, memaksa sebagian penjual membeli label lewat platform pihak ketiga; pada saat yang sama, jumlah pesanan dan angka penjualan di Seller Central terlambat diperbarui. Penjual yang mengirim sendiri di Amazon AS dan gặp masalah opsi label dapat beralih ke kanal label lain untuk menjaga ketepatan waktu, dan memperhatikan angka laporan selama periode keterlambatan."
+      },
+      "vi": {
+       "title": "",
+       "summary": "Amazon Mỹ tuần này liên tiếp gặp sự cố hệ thống: từ ngày 9 tháng 12, nhiều người bán phản ánh USPS Ground Advantage không hiển thị trong Buy Shipping, hoặc tùy chọn hãng vận chuyển bị ẩn vì hệ thống dự kiến giao muộn, khiến một số người bán phải mua nhãn qua nền tảng bên thứ ba; cùng lúc, số đơn và doanh số trong Seller Central cập nhật chậm. Người bán tự giao trên Amazon Mỹ khi gặp lỗi tùy chọn nhãn có thể chuyển sang kênh mua nhãn khác để bảo đảm thời gian giao, và lưu ý số liệu báo cáo trong giai đoạn chậm cập nhật."
+      },
+      "th": {
+       "title": "",
+       "summary": "Amazon สหรัฐฯ สัปดาห์นี้เกิดปัญหาระบบต่อเนื่อง ตั้งแต่วันที่ 9 ธันวาคม ผู้ขายหลายรายรายงานว่า USPS Ground Advantage ไม่แสดงใน Buy Shipping หรือถูกซ่อนตัวเลือกผู้ขนส่งเพราะระบบคาดว่าจะส่งช้า ทำให้ผู้ขายบางรายต้องซื้อฉลากผ่านแพลตฟอร์มภายนอก ขณะเดียวกันตัวเลขคำสั่งซื้อและยอดขายใน Seller Central อัปเดตล่าช้า ผู้ขายที่จัดส่งเองบน Amazon สหรัฐฯ หากพบปัญหาตัวเลือกฉลากสามารถเปลี่ยนไปใช้ช่องทางซื้อฉลากอื่นเพื่อรักษาเวลา และควรระวังตัวเลขรายงานในช่วงที่ข้อมูลล่าช้า"
+      }
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "summary": "亚马逊墨西哥站出现定价异常：有卖家报告大批待处理订单的价格从 3800.90 墨西哥比索跌至 134.99 墨西哥比索，单个卖家涉及 724 单，并占用了其美国站 FBA 库存，其他卖家也报告了类似的价格骤降。异常疑似与货币换算有关，亚马逊尚未确认修复。在亚马逊墨西哥站销售的卖家应立即核查在售商品价格与待处理订单，发现异常先暂停相关商品并联系平台处理。",
+     "translations": {
+      "en": {
+       "title": "",
+       "summary": "Amazon Mexico saw a pricing glitch: a seller reported a large batch of pending orders priced at MX$134.99 instead of MX$3,800.90, involving 724 orders for one seller and tying up their US FBA inventory, and other sellers reported similar price drops. The glitch is suspected to involve currency conversion, and Amazon has not confirmed a fix. Sellers on Amazon Mexico should immediately check listing prices and pending orders, and on finding anomalies pause the affected listings and contact the platform."
+      },
+      "id": {
+       "title": "",
+       "summary": "Amazon Meksiko mengalami kesalahan harga: seorang penjual melaporkan banyak pesanan tertunda berharga MX$134,99 bukan MX$3.800,90, melibatkan 724 pesanan untuk satu penjual dan mengikat stok FBA AS mereka, dan penjual lain melaporkan penurunan harga serupa. Kesalahan ini diduga terkait konversi mata uang, dan Amazon belum mengonfirmasi perbaikan. Penjual di Amazon Meksiko sebaiknya segera memeriksa harga listing dan pesanan tertunda, dan bila menemukan kejanggalan, jeda listing terkait dan hubungi platform."
+      },
+      "vi": {
+       "title": "",
+       "summary": "Amazon Mexico xảy ra lỗi giá: một người bán báo cáo nhiều đơn chờ xử lý có giá 134,99 peso thay vì 3.800,90 peso, liên quan 724 đơn của một người bán và chiếm dụng tồn kho FBA Mỹ của họ, các người bán khác cũng báo giá giảm tương tự. Lỗi bị nghi liên quan chuyển đổi tiền tệ, và Amazon chưa xác nhận đã sửa. Người bán trên Amazon Mexico nên kiểm tra ngay giá listing và đơn chờ xử lý, nếu phát hiện bất thường thì tạm dừng listing liên quan và liên hệ nền tảng."
+      },
+      "th": {
+       "title": "",
+       "summary": "Amazon เม็กซิโกเกิดความผิดพลาดด้านราคา ผู้ขายรายหนึ่งรายงานคำสั่งซื้อรอดำเนินการจำนวนมากมีราคา 134.99 เปโซแทนที่จะเป็น 3,800.90 เปโซ เกี่ยวข้องกับคำสั่งซื้อ 724 รายการของผู้ขายรายเดียว และผูกสต็อก FBA สหรัฐฯ ของเขาไว้ ผู้ขายรายอื่นก็รายงานราคาตกคล้ายกัน ความผิดพลาดถูกสงสัยว่าเกี่ยวกับการแปลงสกุลเงิน และ Amazon ยังไม่ยืนยันการแก้ไข ผู้ขายบน Amazon เม็กซิโกควรตรวจสอบราคาสินค้าและคำสั่งซื้อรอดำเนินการทันที หากพบความผิดปกติให้หยุดสินค้าที่เกี่ยวข้องและติดต่อแพลตฟอร์ม"
+      }
+     }
+    },
+    {
+     "date": "2026-12-10",
+     "summary": "FedEx One Rate 近两周出现异常收费：有 Seller Fulfilled Prime 卖家发现，One Rate 两日达包裹被加收 16 美元周六派送费，其中超小号箱被收费、信封未被收费，在 FedEx 官网询价工具里也能复现。卖家怀疑是系统未正确识别 One Rate 资费所致。用 FedEx One Rate 发货的卖家应抽查近两周账单，发现同类加收及时向 FedEx 申诉。",
+     "translations": {
+      "en": {
+       "title": "",
+       "summary": "FedEx One Rate showed abnormal charges over the past two weeks: a Seller Fulfilled Prime seller found a $16 Saturday delivery fee added to One Rate two-day parcels, charged on extra-small boxes but not on envelopes, and reproducible in the rate tool on FedEx's own site. The seller suspects the system is failing to recognize One Rate pricing. Sellers shipping with FedEx One Rate should spot-check bills from the past two weeks and dispute similar surcharges with FedEx promptly."
+      },
+      "id": {
+       "title": "",
+       "summary": "FedEx One Rate menunjukkan biaya abnormal selama dua minggu terakhir: seorang penjual Seller Fulfilled Prime menemukan biaya pengiriman Sabtu $16 ditambahkan ke paket One Rate dua hari, dikenakan pada kotak ekstra kecil tetapi tidak pada amplop, dan dapat direproduksi di alat tarif situs FedEx sendiri. Penjual menduga sistem gagal mengenali tarif One Rate. Penjual yang mengirim dengan FedEx One Rate sebaiknya memeriksa sampel tagihan dua minggu terakhir dan segera menyengketakan biaya serupa ke FedEx."
+      },
+      "vi": {
+       "title": "",
+       "summary": "FedEx One Rate xuất hiện khoản thu bất thường trong hai tuần qua: một người bán Seller Fulfilled Prime phát hiện phí giao thứ Bảy 16 đô la bị cộng vào kiện One Rate hai ngày, thu trên hộp siêu nhỏ nhưng không thu trên phong bì, và có thể tái hiện trong công cụ báo giá trên trang của FedEx. Người bán nghi hệ thống không nhận diện đúng giá One Rate. Người bán dùng FedEx One Rate nên kiểm tra mẫu hóa đơn hai tuần qua và khiếu nại các khoản thu tương tự với FedEx kịp thời."
+      },
+      "th": {
+       "title": "",
+       "summary": "FedEx One Rate พบการเรียกเก็บผิดปกติในช่วงสองสัปดาห์ที่ผ่านมา ผู้ขาย Seller Fulfilled Prime รายหนึ่งพบค่าจัดส่งวันเสาร์ 16 ดอลลาร์ถูกบวกเข้าพัสดุ One Rate แบบสองวัน โดยเก็บกับกล่องขนาดเล็กพิเศษแต่ไม่เก็บกับซอง และสามารถทำซ้ำได้ในเครื่องมือคำนวณราคาบนเว็บไซต์ของ FedEx เอง ผู้ขายสงสัยว่าระบบไม่รู้จักอัตรา One Rate อย่างถูกต้อง ผู้ขายที่ใช้ FedEx One Rate ควรสุ่มตรวจใบเรียกเก็บสองสัปดาห์ที่ผ่านมา และโต้แย้งค่าธรรมเนียมลักษณะเดียวกันกับ FedEx โดยเร็ว"
+      }
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "summary": "Etsy 在圣诞旺季出现送达预估异常：多名 Etsy 卖家反映，几乎全部商品向买家展示的送达窗口被排到圣诞节之后，尽管其处理时效只设 1 至 2 天、邮政截单日还有约一周；有卖家称近两天销量明显下滑，调整处理时效与配送选项均未解决，Etsy 客服未给出有效处理办法。在 Etsy 销售的卖家应检查自己商品页展示的送达日期，旺季订单沟通中主动向买家说明实际发货时效。",
+     "translations": {
+      "en": {
+       "title": "",
+       "summary": "Etsy showed abnormal delivery estimates during the Christmas peak: several Etsy sellers report that nearly all their listings display delivery windows after Christmas, even though their processing time is set to 1-2 days and the postal cutoff is still about a week away; one seller says sales dropped noticeably over two days, and changing processing times or shipping options did not help, while Etsy support offered no effective fix. Sellers on Etsy should check the delivery dates shown on their listing pages and proactively tell buyers their actual dispatch times in peak-season order messages."
+      },
+      "id": {
+       "title": "",
+       "summary": "Etsy menampilkan estimasi pengiriman abnormal selama puncak Natal: beberapa penjual Etsy melaporkan hampir semua listing mereka menunjukkan jendela pengiriman setelah Natal, padahal waktu pemrosesan mereka hanya 1-2 hari dan batas akhir pos masih sekitar seminggu lagi; seorang penjual menyebut penjualan turun signifikan dalam dua hari, dan mengubah waktu pemrosesan atau opsi pengiriman tidak membantu, sementara dukungan Etsy tidak memberi solusi efektif. Penjual di Etsy sebaiknya memeriksa tanggal pengiriman yang tampil di halaman listing mereka dan secara proaktif memberi tahu pembeli waktu pengiriman sebenarnya dalam pesan pesanan musim puncak."
+      },
+      "vi": {
+       "title": "",
+       "summary": "Etsy hiển thị dự kiến giao hàng bất thường trong mùa cao điểm Giáng sinh: nhiều người bán Etsy phản ánh gần như mọi listing đều hiển thị cửa sổ giao hàng sau Giáng sinh, dù thời gian xử lý chỉ đặt 1-2 ngày và hạn chót bưu chính còn khoảng một tuần; một người bán cho biết doanh số giảm rõ trong hai ngày, và việc đổi thời gian xử lý hay tùy chọn vận chuyển không giúp ích, trong khi hỗ trợ của Etsy không đưa ra cách xử lý hiệu quả. Người bán trên Etsy nên kiểm tra ngày giao hàng hiển thị trên trang listing và chủ động thông báo cho người mua thời gian gửi hàng thực tế trong tin nhắn đơn hàng mùa cao điểm."
+      },
+      "th": {
+       "title": "",
+       "summary": "Etsy แสดงการประมาณเวลาจัดส่งผิดปกติในช่วงพีคคริสต์มาส ผู้ขาย Etsy หลายรายรายงานว่าสินค้าเกือบทั้งหมดแสดงช่วงเวลาจัดส่งหลังคริสต์มาส ทั้งที่ตั้งเวลาดำเนินการไว้เพียง 1-2 วัน และกำหนดส่งไปรษณีย์ยังเหลือประมาณหนึ่งสัปดาห์ ผู้ขายรายหนึ่งระบุว่ายอดขายลดลงอย่างเห็นได้ชัดในสองวัน และการเปลี่ยนเวลาดำเนินการหรือตัวเลือกการจัดส่งไม่ช่วย ขณะที่ฝ่ายสนับสนุนของ Etsy ไม่ได้ให้วิธีแก้ที่มีประสิทธิภาพ ผู้ขายบน Etsy ควรตรวจสอบวันที่จัดส่งที่แสดงบนหน้าสินค้า และแจ้งเวลาจัดส่งจริงให้ผู้ซื้อทราบล่วงหน้าในข้อความคำสั่งซื้อช่วงพีค"
+      }
+     }
+    },
+    {
+     "date": "2026-12-09",
+     "summary": "Shopify 于 2026 年 12 月 9 日为 Flow 新增 Evaluate data 任务：卖家可用 AI 对订单备注、评价等工作流数据做分类、打分或是否判断，结果以结构化形式供后续条件与动作使用。用 Shopify Flow 做自动化运营的卖家可把评价分级、订单备注分类等人工判断环节接入该任务测试。",
+     "translations": {
+      "en": {
+       "title": "",
+       "summary": "Shopify added an Evaluate data task to Flow on December 9, 2026: sellers can use AI to classify, score or make yes/no judgments on workflow data such as order notes and reviews, with results returned in structured form for later conditions and actions. Sellers using Shopify Flow for automation can test wiring manual-judgment steps such as review grading and order-note classification into this task."
+      },
+      "id": {
+       "title": "",
+       "summary": "Shopify menambahkan tugas Evaluate data ke Flow pada 9 Desember 2026: penjual dapat memakai AI untuk mengklasifikasikan, memberi skor, atau membuat penilaian ya/tidak pada data alur kerja seperti catatan pesanan dan ulasan, dengan hasil terstruktur untuk kondisi dan tindakan berikutnya. Penjual yang memakai Shopify Flow untuk otomasi dapat menguji menghubungkan langkah penilaian manual seperti penilaian ulasan dan klasifikasi catatan pesanan ke tugas ini."
+      },
+      "vi": {
+       "title": "",
+       "summary": "Shopify bổ sung tác vụ Evaluate data cho Flow vào ngày 9 tháng 12 năm 2026: người bán có thể dùng AI để phân loại, chấm điểm hoặc phán đoán có/không đối với dữ liệu quy trình như ghi chú đơn hàng và đánh giá, với kết quả dạng cấu trúc cho các điều kiện và hành động tiếp theo. Người bán dùng Shopify Flow để tự động hóa có thể thử đưa các bước phán đoán thủ công như phân hạng đánh giá và phân loại ghi chú đơn hàng vào tác vụ này."
+      },
+      "th": {
+       "title": "",
+       "summary": "Shopify เพิ่มงาน Evaluate data ให้ Flow เมื่อวันที่ 9 ธันวาคม 2026 ผู้ขายสามารถใช้ AI จัดหมวดหมู่ ให้คะแนน หรือตัดสินใช่/ไม่ใช่กับข้อมูลเวิร์กโฟลว์ เช่น หมายเหตุคำสั่งซื้อและรีวิว โดยผลลัพธ์จะอยู่ในรูปแบบมีโครงสร้างสำหรับเงื่อนไขและการดำเนินการถัดไป ผู้ขายที่ใช้ Shopify Flow ทำระบบอัตโนมัติสามารถทดลองเชื่อมขั้นตอนการตัดสินด้วยคน เช่น การจัดระดับรีวิวและการจัดหมวดหมู่หมายเหตุคำสั่งซื้อ เข้ากับงานนี้ได้"
+      }
+     }
+    },
+    {
+     "date": "2026-12-09",
+     "summary": "沃尔玛美国站于 2026 年 12 月 9 日发布卖家自建 virtual packs 与 virtual bundles 政策：virtual packs 指同一商品的多件gói组合，virtual bundles 指不同互补商品的gói组合，政策覆盖内容准确性、商品资格与定价等合规要求。在沃尔玛美国站自建gói组合装刊登的卖家，发布前应逐条对照新政策核对gói组合内容与定价。",
+     "translations": {
+      "en": {
+       "title": "",
+       "summary": "Walmart US published a policy on December 9, 2026 for seller-created virtual packs and virtual bundles: virtual packs are multi-unit combinations of the same item, and virtual bundles combine different complementary items; the policy covers content accuracy, item eligibility and pricing requirements. Sellers creating combination listings on Walmart US should check combination contents and pricing against the new policy item by item before publishing."
+      },
+      "id": {
+       "title": "",
+       "summary": "Walmart AS menerbitkan kebijakan pada 9 Desember 2026 untuk virtual packs dan virtual bundles buatan penjual: virtual packs adalah kombinasi beberapa unit barang yang sama, dan virtual bundles menggabungkan barang pelengkap yang berbeda; kebijakan ini mencakup akurasi konten, kelayakan barang, dan persyaratan harga. Penjual yang membuat listing kombinasi di Walmart AS sebaiknya memeriksa isi kombinasi dan harga terhadap kebijakan baru satu per satu sebelum menerbitkan."
+      },
+      "vi": {
+       "title": "",
+       "summary": "Walmart Mỹ công bố chính sách ngày 9 tháng 12 năm 2026 cho virtual packs và virtual bundles do người bán tự tạo: virtual packs lànhiều đơn vị của cùng một mặt hàng, virtual bundles kết hợp các mặt hàng bổ trợ khác nhau; chính sách bao gồm độ chính xác nội dung, điều kiện mặt hàng và yêu cầu giá. Người bán tạo listinggói组合 trên Walmart Mỹ nên đối chiếu nội dunggói组合 và giá với chính sách mới từng mục trước khi đăng."
+      },
+      "th": {
+       "title": "",
+       "summary": "Walmart สหรัฐฯ เผยแพร่นโยบายเมื่อวันที่ 9 ธันวาคม 2026 สำหรับ virtual packs และ virtual bundles ที่ผู้ขายสร้างเอง โดย virtual packs คือการรวมสินค้าชิ้นเดียวกันหลายหน่วย และ virtual bundles คือการรวมสินค้าที่เสริมกันต่างชนิดกัน นโยบายครอบคลุมความถูกต้องของเนื้อหา คุณสมบัติสินค้า และข้อกำหนดด้านราคา ผู้ขายที่สร้างรายการสินค้าแบบรวมชุดบน Walmart สหรัฐฯ ควรตรวจสอบเนื้อหาชุดและราคาตามนโยบายใหม่ทีละข้อก่อนเผยแพร่"
+      }
+     }
+    }
+   ]
+  },
   {
    "week": "2026-11-29 ~ 2026-12-06",
    "coverage": "2026-11-29 至 2026-12-06",
