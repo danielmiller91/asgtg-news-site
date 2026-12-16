@@ -149,6 +149,9 @@ html[data-theme="dark"] .card:not(.brief) .pill{color:#26282E}
 .empty{text-align:center;color:var(--muted);padding:56px 0;font-size:14px}
 footer{border-top:1px solid var(--border);margin-top:26px;padding:22px 0 40px;
   font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer nav{flex-basis:100%;line-height:1.9}
+footer nav a{color:inherit;white-space:nowrap;margin-right:12px;text-underline-offset:3px}
+footer nav a:hover{color:var(--accent)}
 footer .b{font-family:"Noto Serif SC","Noto Serif Thai",serif;font-weight:900;color:var(--ink);letter-spacing:.05em}
 footer .id{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px}
 footer .by::before{content:"·";margin-right:8px}
@@ -206,7 +209,7 @@ footer .by a{color:var(--accent);text-decoration:none;border-bottom:1px solid va
 <div class="wrap">
   <main id="stream"><noscript><div class="empty">本页新闻列表需要启用 JavaScript 才能显示。</div></noscript></main>
   <div class="sentinel" id="sentinel"></div>
-  <footer><span class="id"><span class="b">跨境卖家小报</span><span class="by" id="byLine">由 <a href="https://getchrovia.com" target="_blank" rel="noopener">Chrovia</a> 出品</span></span><span id="footNote">每周日 20:00（美东时间）更新 · 北京时间周一 09:00（夏令时 08:00）</span></footer>
+  <footer><span class="id"><span class="b">跨境卖家小报</span><span class="by" id="byLine">由 <a href="https://getchrovia.com" target="_blank" rel="noopener">Chrovia</a> 出品</span></span><span id="footNote">每周日 20:00（美东时间）更新 · 北京时间周一 09:00（夏令时 08:00）</span><!-- editions --></footer>
 </div>
 <script>
 const LANGS = ['zh','en','id','vi','th'];
@@ -290,8 +293,9 @@ function loadLang(l){
   if (l === 'zh' || i18nState[l] === 'done') { applyI18n(l); return; }
   if (i18nState[l] === 'loading') return;
   i18nState[l] = 'loading';
-  fetch(`i18n/${l}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(map => {
-    i18nCache[l] = map; i18nState[l] = 'done'; applyI18n(l);
+  const load = file => fetch(`i18n/${l}/${file}`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  load('index.json').then(files => Promise.all(files.map(load))).then(maps => {
+    i18nCache[l] = Object.assign({}, ...maps); i18nState[l] = 'done'; applyI18n(l);
     if (lang === l) renderKeep();
   }).catch(() => { delete i18nState[l]; });
 }
